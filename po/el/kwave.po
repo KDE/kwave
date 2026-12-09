@@ -3,20 +3,21 @@
 #
 # Stelios <sstavra@gmail.com>, 2017, 2019, 2020.
 # SPDX-FileCopyrightText: 2024 Antonis Geralis <capoiosct@gmail.com>
+# SPDX-FileCopyrightText: 2026 Petros Vidalis <pvidalis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-07 00:47+0000\n"
-"PO-Revision-Date: 2024-09-20 13:15+0300\n"
-"Last-Translator: Antonis Geralis <capoiosct@gmail.com>\n"
+"PO-Revision-Date: 2026-12-07 22:41+0200\n"
+"Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
 "Language: el\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 24.08.1\n"
+"X-Generator: Lokalize 25.12.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -217,12 +218,12 @@ msgstr "Πρόσθετο εγγραφής με PulseAudio"
 #: kwave/main.cpp:83
 #, kde-format
 msgid "Mark Penner"
-msgstr ""
+msgstr "Mark Penner"
 
 #: kwave/main.cpp:86
 #, kde-format
 msgid "https://markpenner.space"
-msgstr ""
+msgstr "https://markpenner.space"
 
 #: kwave/main.cpp:90
 #, kde-format
@@ -1303,9 +1304,7 @@ msgid "#%1 (%2)"
 msgstr "#%1 (%2)"
 
 #: kwave/TopWidget.cpp:1441
-#, fuzzy, kde-format
-#| msgctxt "list menue entry of a label, without description, %1=index"
-#| msgid "#%1"
+#, kde-format
 msgctxt "list menu entry of a label, without description, %1=index"
 msgid "#%1"
 msgstr "#%1"
@@ -1828,16 +1827,12 @@ msgid "Album"
 msgstr "Άλμπουμ"
 
 #: libkwave/FileInfo.cpp:38
-#, fuzzy
-#| msgid ""
-#| "Name of the album if the source is an album\n"
-#| "that consist of more medias."
 msgid ""
 "Name of the album if the source is an album\n"
 "that consist of more media."
 msgstr ""
-"Όνομα του άλμπουμ αν η πηγή είναι άλμπουμ\n"
-"που αποτελείται από πολλά αρχεία πολυμέσων."
+"Όνομα του άλμπουμ, αν η πηγή είναι άλμπουμ\n"
+"που αποτελείται από περισσότερα από ένα μέσα."
 
 #: libkwave/FileInfo.cpp:42
 msgid "Annotation"
@@ -2067,11 +2062,11 @@ msgstr ""
 
 #: libkwave/FileInfo.cpp:156
 msgid "ID3 Tags"
-msgstr ""
+msgstr "Ετικέτες ID3"
 
 #: libkwave/FileInfo.cpp:157
 msgid "List of ID3 Tags"
-msgstr ""
+msgstr "Λίστα ετικετών ID3"
 
 #: libkwave/FileInfo.cpp:160
 msgid "ISRC"
@@ -3963,39 +3958,29 @@ msgstr ""
 "'%1'"
 
 #: plugins/codec_audiofile/AudiofileEncoder.cpp:463
-#, fuzzy, kde-format
-#| msgid ""
-#| "This codec supports only mono or stereo files, %1 channels are not "
-#| "supported."
+#, kde-format
 msgid "This file format supports only mono, %1 channels are not supported."
 msgstr ""
-"Αυτός ο κωδικοποιητής υποστηρίζει μόνο μονοφωνικά ή στερεοφωνικά αρχεία, %1 "
-"κανάλια δεν υποστηρίζονται."
+"Η μορφή αρχείου υποστηρίζει μόνο μονοφωνικό ήχο. Δεν υποστηρίζει %1 κανάλια."
 
 #: plugins/codec_audiofile/AudiofileEncoder.cpp:467
 #: plugins/codec_flac/FlacEncoder.cpp:200
-#, fuzzy, kde-format
-#| msgid ""
-#| "This codec supports only mono or stereo files, %1 channels are not "
-#| "supported."
+#, kde-format
 msgid ""
 "This file format supports only up to %1 channels, %2 channels are not "
 "supported."
 msgstr ""
-"Αυτός ο κωδικοποιητής υποστηρίζει μόνο μονοφωνικά ή στερεοφωνικά αρχεία, %1 "
-"κανάλια δεν υποστηρίζονται."
+"Η μορφή αρχείου υποστηρίζει έως %1 κανάλια. Δεν υποστηρίζει %2 κανάλια."
 
 #: plugins/codec_audiofile/AudiofileEncoder.cpp:474
-#, fuzzy, kde-format
-#| msgid "Unable to open the file for saving."
+#, kde-format
 msgid "Unable to open the destination device for writing."
-msgstr "Αδυναμία ανοίγματος του αρχείου για αποθήκευση."
+msgstr "Δεν ήταν δυνατό το άνοιγμα της συσκευής προορισμού για εγγραφή."
 
 #: plugins/codec_audiofile/AudiofileEncoder.cpp:524
-#, fuzzy, kde-format
-#| msgid "Unable to open the FLAC encoder."
+#, kde-format
 msgid "Unable to initialize libaudiofile encoder."
-msgstr "Αδυναμία ανοίγματος του κωδικοποιητή FLAC."
+msgstr "Δεν ήταν δυνατή η αρχικοποίηση του κωδικοποιητή libaudiofile."
 
 #: plugins/codec_flac/FlacCodecPlugin.h:57
 #, kde-format
@@ -4038,16 +4023,13 @@ msgid "MPEG layer I audio"
 msgstr "MPEG layer I audio"
 
 #: plugins/codec_mp3/MP3Decoder.cpp:173
-#, fuzzy, kde-format
-#| msgid ""
-#| "The file contains an invalid channel mode 0x%1\n"
-#| "Assuming Mono..."
+#, kde-format
 msgid ""
 "The file contains an invalid channel mode (%1).\n"
 "Assuming Mono..."
 msgstr ""
-"Το αρχείο περιέχει μια μη έγκυρη λειτουργία καναλιού 0x%1\n"
-"Θεωρείται μονοφωνικό..."
+"Το αρχείο περιέχει μη έγκυρη λειτουργία καναλιών (%1).\n"
+"Θεωρείται μονοφωνικό…"
 
 #: plugins/codec_mp3/MP3Decoder.cpp:549
 #, kde-format
@@ -4751,15 +4733,12 @@ msgid "End of file before finding all Vorbis headers."
 msgstr "Τέλος αρχείου πριν την εύρεση όλων των επικεφαλίδων Vorbis."
 
 #: plugins/codec_ogg/VorbisEncoder.cpp:106
-#, fuzzy, kde-format
-#| msgid ""
-#| "This codec supports only mono or stereo files, %1 channels are not "
-#| "supported."
+#, kde-format
 msgid ""
 "This codec supports only 1 ... 255 channels, %1 channels are not supported."
 msgstr ""
-"Αυτός ο κωδικοποιητής υποστηρίζει μόνο μονοφωνικά ή στερεοφωνικά αρχεία, %1 "
-"κανάλια δεν υποστηρίζονται."
+"Αυτός ο κωδικοποιητής υποστηρίζει μόνο 1 έως 255 κανάλια. Δεν υποστηρίζει %1 "
+"κανάλια."
 
 #: plugins/codec_ogg/VorbisEncoder.cpp:137
 #, kde-format
@@ -4767,6 +4746,9 @@ msgid ""
 "Ogg/Vorbis does not support ABR mode when using more than two channels. "
 "Switch to VBR mode with %1% and continue?"
 msgstr ""
+"Το Ogg/Vorbis δεν υποστηρίζει τη λειτουργία ABR με περισσότερα από δύο "
+"κανάλια. Να γίνει μετάβαση σε λειτουργία VBR με %1% και να συνεχιστεί η "
+"διαδικασία;"
 
 #: plugins/codec_ogg/VorbisEncoder.cpp:158
 #, kde-format
@@ -4958,12 +4940,12 @@ msgstr "Αρχείο έργου K3b (*.k3b)"
 #: plugins/export_k3b/K3BExportDialog.cpp:157
 #, kde-format
 msgid "Please choose a K3b project file name"
-msgstr ""
+msgstr "Επιλέξτε όνομα αρχείου για το έργο K3b"
 
 #: plugins/export_k3b/K3BExportDialog.cpp:161
 #, kde-format
 msgid "Please choose where to export the audio files"
-msgstr ""
+msgstr "Επιλέξτε πού θα εξαχθούν τα αρχεία ήχου"
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpInputSettings)
 #: plugins/export_k3b/K3BExportDialogBase.ui:35
@@ -5070,30 +5052,27 @@ msgstr "Θέση εξαγωγής:"
 
 #. i18n: ectx: property (text), widget (QLabel, lblFilename)
 #: plugins/export_k3b/K3BExportDialogBase.ui:154
-#, fuzzy, kde-format
-#| msgctxt "file type filter when exporting to K3b"
-#| msgid "K3b project file (*.k3b)"
+#, kde-format
 msgid "K3b Project File:"
-msgstr "Αρχείο έργου K3b (*.k3b)"
+msgstr "Αρχείο έργου K3b:"
 
 #. i18n: ectx: property (whatsThis), widget (KUrlRequester, fileUrlRequester)
 #: plugins/export_k3b/K3BExportDialogBase.ui:161
 #, kde-format
 msgid "Location to save the K3b project file"
-msgstr ""
+msgstr "Θέση αποθήκευσης του αρχείου έργου K3b"
 
 #. i18n: ectx: property (placeholderText), widget (KUrlRequester, fileUrlRequester)
 #: plugins/export_k3b/K3BExportDialogBase.ui:173
-#, fuzzy, kde-format
-#| msgid "New File"
+#, kde-format
 msgid "Project File"
-msgstr "Νέο αρχείο"
+msgstr "Αρχείο έργου"
 
 #. i18n: ectx: property (whatsThis), widget (KUrlRequester, dirUrlRequester)
 #: plugins/export_k3b/K3BExportDialogBase.ui:180
 #, kde-format
 msgid "Location to export the audio files to"
-msgstr ""
+msgstr "Θέση εξαγωγής των αρχείων ήχου"
 
 #. i18n: ectx: property (placeholderText), widget (KUrlRequester, dirUrlRequester)
 #: plugins/export_k3b/K3BExportDialogBase.ui:189
@@ -6131,7 +6110,7 @@ msgstr "Υποσυσκευή %1: "
 #: plugins/playback/PlayBack-ALSA.cpp:1021 plugins/record/Record-ALSA.cpp:1203
 #, kde-format
 msgid "Virtual / ALSA Plugins"
-msgstr ""
+msgstr "Εικονικές συσκευές / πρόσθετα ALSA"
 
 #: plugins/playback/PlayBack-OSS.cpp:164
 #, kde-format
@@ -6220,10 +6199,9 @@ msgid "The audio device '%1' is unknown or no longer connected"
 msgstr "Η συσκευή ήχου '%1' είναι άγνωστη ή δεν είναι πλέον συνδεδεμένη"
 
 #: plugins/playback/PlayBack-Qt.cpp:159
-#, fuzzy, kde-format
-#| msgid "Error: Codec not supported"
+#, kde-format
 msgid "format not supported"
-msgstr "Σφάλμα: ο κωδικοποιητής δεν υποστηρίζεται"
+msgstr "η μορφή δεν υποστηρίζεται"
 
 #: plugins/playback/PlayBack-Qt.cpp:234
 #, kde-format
@@ -6318,22 +6296,7 @@ msgstr "Μέθοδος ή σύστημα αναπαραγωγής"
 
 #. i18n: ectx: property (whatsThis), widget (KComboBox, cbMethod)
 #: plugins/playback/PlayBackDlg.ui:128
-#, fuzzy, kde-format
-#| msgid ""
-#| "<b>Playback Method:</b><p>Choose a method or system used for\n"
-#| "playback. Depending on the compilation options you can select one of the "
-#| "following methods:</p>\n"
-#| "<p><b><i>OSS (Open Sound System)</i></b>: The oldest linux "
-#| "implementation, capable of mono and stereo output. Deprecated since linux "
-#| "kernel 2.6, but still wide spread. Might collide with PulseAudio or other "
-#| "sound applications, only one application at a time can use OSS playback !"
-#| "</p>\n"
-#| "<p><b><i>ALSA (Advanced Linux Sound Architecture)</i></b>: Supercedes "
-#| "OSS, supports more features and more hardware. Might collide with other "
-#| "applications like OSS does, but has a plugin called <i>dmix</i> as a way "
-#| "out.</p>\n"
-#| "<p><b><i>PulseAudio</i></b>: The preferred way of doing playback in KDE. "
-#| "Multiple applications can play at the same time.</p>"
+#, kde-format
 msgid ""
 "<b>Playback Method:</b><p>Choose a method or system used for\n"
 "playback. Depending on the compilation options you can select one of the "
@@ -6349,20 +6312,20 @@ msgid ""
 "<p><b><i>PulseAudio</i></b>: The preferred way of doing playback in KDE. "
 "Multiple applications can play at the same time.</p>"
 msgstr ""
-"<b>Μέθοδος αναπαραγωγής:</b><p>Επιλέξτε μέθοδο ή σύστημα αναπαραγωγής.\n"
-"Ανάλογα με τις επιλογές επεξεργασίας μπορείτε να επιλέξετε μία από τις "
-"ακόλουθες μεθόδους:</p>\n"
-"<p><b><i>OSS (Open Sound System)</i></b>: Η παλαιότερη υλοποίηση σε linux, "
-"με μονοφωνική και στερεοφωνική έξοδο. Ανεπιθύμητη από τον πυρήνα linux 2.6, "
-"αλλά ακόμη διαδεδομένη. Ίσως να συγκρούεται με το PulseAudio ή άλλες "
-"εφαρμογές ήχου, μόνο μία εφαρμογή τη φορά μπορεί να χρησιμοποιήσει την "
-"αναπαραγωγή OSS !</p>\n"
-"<p><b><i>ALSA (Advanced Linux Sound Architecture)</i></b>: Υπερισχύει του "
-"OSS, υποστηρίζει περισσότερα χαρακτηριστικά και περισσότερο υλικό. Ίσως να "
-"συγκρούεται με άλλες εφαρμογές όπως και το OSS, αλλά τη λύση παρέχει ένα "
-"πρόσθετο που λέγεται <i>dmix</i>.</p>\n"
-"<p><b><i>PulseAudio</i></b>: Ο προτιμώμενος τρόπος αναπαραγωγής στο KDE. "
-"Πολλές εφαρμογές μπορούν να παίζουν την ίδια στιγμή.</p>"
+"<b>Μέθοδος αναπαραγωγής:</b><p>Επιλέξτε μέθοδο ή σύστημα για την\n"
+"αναπαραγωγή. Ανάλογα με τις επιλογές μεταγλώττισης, μπορείτε να επιλέξετε "
+"μία από τις ακόλουθες μεθόδους:</p>\n"
+"<p><b><i>OSS (Open Sound System)</i></b>: Η παλαιότερη υλοποίηση στο Linux, "
+"με μονοφωνική και στερεοφωνική έξοδο. Θεωρείται παρωχημένη από την έκδοση "
+"2.6 του πυρήνα Linux, αλλά παραμένει διαδεδομένη. Ενδέχεται να συγκρούεται "
+"με το PulseAudio ή άλλες εφαρμογές ήχου. Μόνο μία εφαρμογή τη φορά μπορεί να "
+"αναπαράγει ήχο μέσω OSS!</p>\n"
+"<p><b><i>ALSA (Advanced Linux Sound Architecture)</i></b>: Αντικαθιστά το "
+"OSS και υποστηρίζει περισσότερες δυνατότητες και συσκευές. Όπως και το OSS, "
+"ενδέχεται να συγκρούεται με άλλες εφαρμογές. Για αυτές τις περιπτώσεις "
+"διαθέτει το πρόσθετο <i>dmix</i>.</p>\n"
+"<p><b><i>PulseAudio</i></b>: Η προτιμώμενη μέθοδος αναπαραγωγής στο KDE. "
+"Πολλές εφαρμογές μπορούν να αναπαράγουν ήχο ταυτόχρονα.</p>"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel1)
 #: plugins/playback/PlayBackDlg.ui:137
@@ -6938,16 +6901,7 @@ msgstr "Μέθοδος ή σύστημα ηχογράφησης"
 
 #. i18n: ectx: property (whatsThis), widget (KComboBox, cbMethod)
 #: plugins/record/RecordDlg.ui:1028
-#, fuzzy, kde-format
-#| msgid ""
-#| "<b>Recording method:</b><p>Choose a method or system used for\n"
-#| "recording. Depending on the compilation options you can select one of the "
-#| "following methods:</p>\n"
-#| "<p><b><i>OSS (Open Sound System)</i></b>: The oldest linux "
-#| "implementation, only capable of mono and stereo input. Deprecated since "
-#| "linux kernel 2.6, but still wide spread.</p>\n"
-#| "<p><b><i>ALSA (Advanced Linux Sound Architecture)</i></b>: Supercedes "
-#| "OSS, supports more features and more hardware.</p>"
+#, kde-format
 msgid ""
 "<b>Recording method:</b><p>Choose a method or system used for\n"
 "recording. Depending on the compilation options you can select one of the "
@@ -6958,14 +6912,14 @@ msgid ""
 "<p><b><i>ALSA (Advanced Linux Sound Architecture)</i></b>: Supersedes OSS, "
 "supports more features and more hardware.</p>"
 msgstr ""
-"<b>Μέθοδος ηχογράφησης:</b><p>Επιλέξτε μέθοδο ή σύστημα ηχογράφησης.\n"
-"Ανάλογα με τις επιλογές επεξεργασίας μπορείτε να επιλέξετε μία από τις "
-"ακόλουθες μεθόδους:</p>\n"
-"<p><b><i>OSS (Open Sound System)</i></b>: Η παλαιότερη υλοποίηση σε linux, "
-"με μονοφωνική και στερεοφωνική έξοδο. Ανεπιθύμητη από τον πυρήνα linux 2.6, "
-"αλλά ακόμη διαδεδομένη.</p>\n"
-"<p><b><i>ALSA (Advanced Linux Sound Architecture)</i></b>: Υπερισχύει του "
-"OSS, υποστηρίζει περισσότερα χαρακτηριστικά και περισσότερο υλικό.</p>"
+"<b>Μέθοδος ηχογράφησης:</b><p>Επιλέξτε μέθοδο ή σύστημα για την\n"
+"ηχογράφηση. Ανάλογα με τις επιλογές μεταγλώττισης, μπορείτε να επιλέξετε μία "
+"από τις ακόλουθες μεθόδους:</p>\n"
+"<p><b><i>OSS (Open Sound System)</i></b>: Η παλαιότερη υλοποίηση στο Linux, "
+"μόνο με μονοφωνική και στερεοφωνική είσοδο. Θεωρείται παρωχημένη από την "
+"έκδοση 2.6 του πυρήνα Linux, αλλά παραμένει διαδεδομένη.</p>\n"
+"<p><b><i>ALSA (Advanced Linux Sound Architecture)</i></b>: Αντικαθιστά το "
+"OSS και υποστηρίζει περισσότερες δυνατότητες και συσκευές.</p>"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel1_5)
 #: plugins/record/RecordDlg.ui:1035
@@ -7000,10 +6954,9 @@ msgstr "Επιλο&γή..."
 
 #. i18n: ectx: property (text), widget (QLabel, txtSourceBuffer)
 #: plugins/record/RecordDlg.ui:1133
-#, fuzzy, kde-format
-#| msgid "0%"
+#, kde-format
 msgid "0"
-msgstr "0%"
+msgstr "0"
 
 #. i18n: ectx: property (text), widget (Kwave::TreeWidgetWrapper, listDevices)
 #: plugins/record/RecordDlg.ui:1181
@@ -7161,7 +7114,7 @@ msgstr "Αλλαγή ρυθμού δειγμάτων από %1 kHz σε %2 kHz..
 #: plugins/saveblocks/SaveBlocksDialog.cpp:200
 #, kde-format
 msgid "Please choose where to save the files"
-msgstr ""
+msgstr "Επιλέξτε πού θα αποθηκευτούν τα αρχεία"
 
 #. i18n: ectx: property (whatsThis), widget (KComboBox, cbPattern)
 #: plugins/saveblocks/SaveBlocksDialogBase.ui:37
@@ -7238,55 +7191,49 @@ msgstr "Πάντα να αρχίζει από το 1, να γίνεται αντ
 
 #. i18n: ectx: property (text), widget (QLabel, lblExtension)
 #: plugins/saveblocks/SaveBlocksDialogBase.ui:102
-#, fuzzy, kde-format
-#| msgid "Mode Extension"
+#, kde-format
 msgid "Extension:"
-msgstr "Mode Extension"
+msgstr "Επέκταση:"
 
 #. i18n: ectx: property (whatsThis), widget (KComboBox, cbExtension)
 #: plugins/saveblocks/SaveBlocksDialogBase.ui:118
 #, kde-format
 msgid "Choose what encoding to save the blocks with."
-msgstr ""
+msgstr "Επιλέξτε την κωδικοποίηση με την οποία θα αποθηκευτούν τα τμήματα."
 
 #. i18n: ectx: property (whatsThis), widget (KUrlRequester, urlRequester)
 #: plugins/saveblocks/SaveBlocksDialogBase.ui:131
 #, kde-format
 msgid "Location to save the files"
-msgstr ""
+msgstr "Θέση αποθήκευσης των αρχείων"
 
 #. i18n: ectx: property (placeholderText), widget (KUrlRequester, urlRequester)
 #: plugins/saveblocks/SaveBlocksDialogBase.ui:140
 #, kde-format
 msgid "Choose where to save the files"
-msgstr ""
+msgstr "Επιλέξτε πού θα αποθηκευτούν τα αρχεία"
 
 #. i18n: ectx: property (whatsThis), widget (QLabel, txtExample)
 #: plugins/saveblocks/SaveBlocksDialogBase.ui:154
-#, fuzzy, kde-format
-#| msgid ""
-#| "Example of the first file name that will be saved, using the file name "
-#| "pattern above and the numbering below"
+#, kde-format
 msgid ""
 "Example of the first file name that will be saved, using the file name "
 "pattern, extension, and numbering"
 msgstr ""
-"Παράδειγμα ονόματος του πρώτου αρχείου που θα αποθηκευθεί, με χρήση του "
-"ονόματος πάνω και της αρίθμησης κάτω"
+"Παράδειγμα ονόματος για το πρώτο αρχείο που θα αποθηκευτεί, με βάση το "
+"μοτίβο ονόματος, την επέκταση και την αρίθμηση"
 
 #. i18n: ectx: property (text), widget (QLabel, txtExample)
 #: plugins/saveblocks/SaveBlocksDialogBase.ui:157
-#, fuzzy, kde-format
-#| msgid "To Next Labels"
+#, kde-format
 msgid "TextLabel"
-msgstr "Σε επόμενες ετικέτες"
+msgstr "Ετικέτα κειμένου"
 
 #. i18n: ectx: property (text), widget (QLabel, lblExample)
 #: plugins/saveblocks/SaveBlocksDialogBase.ui:170
-#, fuzzy, kde-format
-#| msgid "Example:"
+#, kde-format
 msgid "Example file name:"
-msgstr "Παράδειγμα:"
+msgstr "Παράδειγμα ονόματος αρχείου:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkSelectionOnly)
 #: plugins/saveblocks/SaveBlocksDialogBase.ui:189
@@ -7475,43 +7422,39 @@ msgstr "?:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, buttonGroup1)
 #: plugins/sonagram/SonagramDlg.ui:284
-#, fuzzy, kde-format
-#| msgid "display"
+#, kde-format
 msgid "Display"
-msgstr "εμφάνιση"
+msgstr "Εμφάνιση"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cbLocation)
 #: plugins/sonagram/SonagramDlg.ui:294
 #, kde-format
 msgid "show in separate window"
-msgstr ""
+msgstr "Εμφάνιση σε ξεχωριστό παράθυρο"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cbLocation)
 #: plugins/sonagram/SonagramDlg.ui:299
 #, kde-format
 msgid "show below signal"
-msgstr ""
+msgstr "Εμφάνιση κάτω από το σήμα"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cbColorMode)
 #: plugins/sonagram/SonagramDlg.ui:308
-#, fuzzy, kde-format
-#| msgid "Grayscale"
+#, kde-format
 msgid "use grayscale"
-msgstr "Διαβαθμίσεις του γκρι"
+msgstr "Χρήση διαβαθμίσεων του γκρι"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cbColorMode)
 #: plugins/sonagram/SonagramDlg.ui:313
-#, fuzzy, kde-format
-#| msgid "Use colors"
+#, kde-format
 msgid "use colors (RGB)"
-msgstr "Χρήση χρωμάτων"
+msgstr "Χρήση χρωμάτων (RGB)"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cbColorMode)
 #: plugins/sonagram/SonagramDlg.ui:318
-#, fuzzy, kde-format
-#| msgid "Use colors"
+#, kde-format
 msgid "use colors (HSV)"
-msgstr "Χρήση χρωμάτων"
+msgstr "Χρήση χρωμάτων (HSV)"
 
 #: plugins/sonagram/SonagramPlugin.cpp:79
 #: plugins/sonagram/SonagramWindow.cpp:471
@@ -7520,10 +7463,9 @@ msgid "Sonagram"
 msgstr "Ηχόγραμμα"
 
 #: plugins/sonagram/SonagramPlugin.cpp:225
-#, fuzzy, kde-format
-#| msgid "Sonagram of %1"
+#, kde-format
 msgid "Sonagram loaded from %1"
-msgstr "Ηχόγραμμα του %1"
+msgstr "Το ηχόγραμμα φορτώθηκε από το %1"
 
 #: plugins/sonagram/SonagramWindow.cpp:124
 #, kde-format
@@ -7531,10 +7473,9 @@ msgid "&Sonagram"
 msgstr "&Ηχόγραμμα"
 
 #: plugins/sonagram/SonagramWindow.cpp:130
-#, fuzzy, kde-format
-#| msgid "&Export to Bitmap..."
+#, kde-format
 msgid "&Import from Bitmap..."
-msgstr "&Εξαγωγή σε Bitmap..."
+msgstr "&Εισαγωγή από Bitmap…"
 
 #: plugins/sonagram/SonagramWindow.cpp:135
 #, kde-format
@@ -7582,10 +7523,9 @@ msgid "Save Sonagram"
 msgstr "Αποθήκευση ηχογράμματος"
 
 #: plugins/sonagram/SonagramWindow.cpp:272
-#, fuzzy, kde-format
-#| msgid "Save Sonagram"
+#, kde-format
 msgid "Load Sonagram"
-msgstr "Αποθήκευση ηχογράμματος"
+msgstr "Φόρτωση ηχογράμματος"
 
 #: plugins/sonagram/SonagramWindow.cpp:470
 #, kde-format
@@ -7603,16 +7543,14 @@ msgid "Frequency: %1 Hz"
 msgstr "Συχνότητα: %1 Hz"
 
 #: plugins/sonagram/SonagramWindow.cpp:516
-#, fuzzy, kde-format
-#| msgid "Amplitude: 0 %"
+#, kde-format
 msgid "Amplitude: 0"
-msgstr "Πλάτος: 0 %"
+msgstr "Πλάτος: 0"
 
 #: plugins/sonagram/SonagramWindow.cpp:518
-#, fuzzy, kde-format
-#| msgid "Amplitude: %1%"
+#, kde-format
 msgid "Amplitude: %1 dB"
-msgstr "Πλάτος: %1%"
+msgstr "Πλάτος: %1 dB"
 
 #. i18n: ectx: property (windowTitle), widget (QDialog, StringEnterDlg)
 #: plugins/stringenter/StringEnterDlg.ui:21

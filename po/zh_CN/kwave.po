@@ -2223,6 +2223,8 @@ msgid ""
 "used to create the file.\n"
 "Example: 'Kwave v0.6.4-1'"
 msgstr ""
+"标识用于创建文件的软件包名称。\n"
+"示例：'Kwave v0.6.4-1'"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab_source)
 #. i18n: ectx: property (title), widget (QGroupBox, grpSource)
@@ -2238,6 +2240,8 @@ msgid ""
 "who supplied the original subject of the file.\n"
 "Example: 'Chaotic Sound Research'"
 msgstr ""
+"标识提供文件原始主题的个人或组织名称。\n"
+"示例：'Chaotic Sound Research'"
 
 #: libkwave/FileInfo.cpp:270
 msgid "Source form"
@@ -2249,6 +2253,8 @@ msgid ""
 "the material that was digitized.\n"
 "Examples: 'Record/Vinyl/90RPM', 'Audio DAT', 'tape/CrO2/60min'"
 msgstr ""
+"标识被数字化的素材的原始形式。\n"
+"示例：'唱片/黑胶/90转'、'音频 DAT'、'磁带/CrO2/60分钟'"
 
 #: libkwave/FileInfo.cpp:277
 msgid "Subject"
@@ -2259,6 +2265,8 @@ msgid ""
 "Describes the subject of the file.\n"
 "Example: 'Bird voices at early morning'"
 msgstr ""
+"描述文件的主题。\n"
+"示例：'清晨的鸟鸣声'"
 
 #: libkwave/FileInfo.cpp:282
 msgid "Technician"
@@ -2269,6 +2277,8 @@ msgid ""
 "Identifies the technician who digitized the subject file.\n"
 "Example: 'Torvalds, Linus'"
 msgstr ""
+"标识将主题文件数字化的技术员。\n"
+"示例：'Torvalds, Linus'"
 
 #: libkwave/FileInfo.cpp:288
 msgid "Track"
@@ -2310,6 +2320,9 @@ msgid ""
 "of the same track title in a single collection.\n"
 "(e.g. remix info)"
 msgstr ""
+"可用于区分同一合集中\n"
+"同一曲目的多个版本。\n"
+"（例如混音信息）"
 
 #: libkwave/FileProgress.cpp:92
 #, kde-format
@@ -3295,7 +3308,7 @@ msgstr "64 位 IEEE 双精度浮点"
 #: libkwave/SignalManager.cpp:362
 #, kde-format
 msgid "Signal is empty, nothing to save."
-msgstr ""
+msgstr "信号为空，没有可保存的内容。"
 
 #: libkwave/SignalManager.cpp:392
 #, kde-format
@@ -3424,7 +3437,7 @@ msgstr "您是否想要在不能撤销的情况下继续？"
 msgid ""
 "<b>Hint</b>: you can configure the amount of memory<br>available for undo "
 "under '%1'/'%2'."
-msgstr ""
+msgstr "<b>提示</b>：您可以在“%1”/“%2”下配置<br>可用于撤销操作的内存量。"
 
 #: libkwave/SignalManager.cpp:1444
 #, kde-format
@@ -3757,6 +3770,7 @@ msgid ""
 "enabled, you will nearly immediately hear any change in the selected "
 "parameters."
 msgstr ""
+"开始或停止当前设置的预听。如果启用预听，您将几乎立即听到所选参数的任何更改。"
 
 #: plugins/codec_ascii/AsciiCodecPlugin.h:58
 #, kde-format
@@ -3792,7 +3806,7 @@ msgstr "音频内部交换格式"
 #: plugins/codec_audiofile/AudiofileCodecPlugin.h:74
 #, kde-format
 msgid "Audio Visual Research File Format"
-msgstr ""
+msgstr "Audio Visual Research 文件格式"
 
 #: plugins/codec_audiofile/AudiofileCodecPlugin.h:78
 #, kde-format
@@ -3802,7 +3816,7 @@ msgstr "核心音频文件格式"
 #: plugins/codec_audiofile/AudiofileCodecPlugin.h:82
 #, kde-format
 msgid "Berkeley, IRCAM, Carl Sound Format"
-msgstr ""
+msgstr "Berkeley、IRCAM、Carl 声音格式"
 
 #: plugins/codec_audiofile/AudiofileCodecPlugin.h:86
 #, kde-format
@@ -3868,7 +3882,7 @@ msgstr ""
 #: plugins/codec_audiofile/AudiofileEncoder.cpp:463
 #, kde-format
 msgid "This file format supports only mono, %1 channels are not supported."
-msgstr ""
+msgstr "此文件格式仅支持单声道，不支持 %1 声道。"
 
 #: plugins/codec_audiofile/AudiofileEncoder.cpp:467
 #: plugins/codec_flac/FlacEncoder.cpp:200
@@ -3876,17 +3890,17 @@ msgstr ""
 msgid ""
 "This file format supports only up to %1 channels, %2 channels are not "
 "supported."
-msgstr ""
+msgstr "此文件格式最多仅支持 %1 声道，不支持 %2 声道。"
 
 #: plugins/codec_audiofile/AudiofileEncoder.cpp:474
 #, kde-format
 msgid "Unable to open the destination device for writing."
-msgstr ""
+msgstr "无法打开目标设备进行写入。"
 
 #: plugins/codec_audiofile/AudiofileEncoder.cpp:524
 #, kde-format
 msgid "Unable to initialize libaudiofile encoder."
-msgstr ""
+msgstr "无法初始化 libaudiofile 编码器。"
 
 #: plugins/codec_flac/FlacCodecPlugin.h:57
 #, kde-format
@@ -3934,6 +3948,8 @@ msgid ""
 "The file contains an invalid channel mode (%1).\n"
 "Assuming Mono..."
 msgstr ""
+"文件包含无效的声道模式（%1）。\n"
+"假定为单声道..."
 
 #: plugins/codec_mp3/MP3Decoder.cpp:549
 #, kde-format
@@ -4038,6 +4054,8 @@ msgid ""
 "parameter for minimum bitrate in bits/sec\n"
 "(use %1 as placeholder)"
 msgstr ""
+"最低比特率参数（单位：比特/秒）\n"
+"（使用 %1 作为占位符）"
 
 #: plugins/codec_mp3/MP3EncoderDialog.cpp:353
 #, kde-format
@@ -4045,6 +4063,8 @@ msgid ""
 "parameter for maximum bitrate in bits/sec\n"
 "(use %1 as placeholder)"
 msgstr ""
+"最高比特率参数（单位：比特/秒）\n"
+"（使用 %1 作为占位符）"
 
 #: plugins/codec_mp3/MP3EncoderDialog.cpp:357
 #, kde-format
@@ -4052,6 +4072,8 @@ msgid ""
 "parameter for average bitrate in bits/sec\n"
 "(use %1 as placeholder)"
 msgstr ""
+"平均比特率参数（单位：比特/秒）\n"
+"（使用 %1 作为占位符）"
 
 #: plugins/codec_mp3/MP3EncoderDialog.cpp:598
 #, kde-format
@@ -4172,7 +4194,7 @@ msgstr "用于交换字节顺序的参数"
 #: plugins/codec_mp3/MP3EncoderDialogBase.ui:210
 #, kde-format
 msgid "parameter for telling the encoder to use raw data as input format"
-msgstr ""
+msgstr "指示编码器使用原始数据作为输入格式的参数"
 
 #. i18n: ectx: property (text), widget (QLabel, lblRawFormat)
 #: plugins/codec_mp3/MP3EncoderDialogBase.ui:233
@@ -4190,7 +4212,7 @@ msgstr "字节顺序："
 #: plugins/codec_mp3/MP3EncoderDialogBase.ui:259
 #, kde-format
 msgid "parameter to use signed sample format"
-msgstr ""
+msgstr "使用带符号采样格式的参数"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tabFormat)
 #. i18n: ectx: property (title), widget (QGroupBox, GroupBox1_2)
@@ -4231,7 +4253,7 @@ msgstr "单声道："
 #: plugins/codec_mp3/MP3EncoderDialogBase.ui:360
 #, kde-format
 msgid "parameter for single channel files (mono)"
-msgstr ""
+msgstr "单声道文件的参数（单声道）"
 
 #. i18n: ectx: property (text), widget (QLabel, lblStereo)
 #: plugins/codec_mp3/MP3EncoderDialogBase.ui:376
@@ -4246,6 +4268,8 @@ msgid ""
 "parameter for multi channel files\n"
 "(stereo or more channels)"
 msgstr ""
+"多声道文件的参数\n"
+"（立体声或多个声道）"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tabQuality)
 #: plugins/codec_mp3/MP3EncoderDialogBase.ui:420
@@ -4313,7 +4337,7 @@ msgstr "50/15 毫秒"
 #: plugins/codec_mp3/MP3EncoderDialogBase.ui:622
 #, kde-format
 msgid "parameter for 50/15ms emphasis"
-msgstr ""
+msgstr "50/15ms 预加重参数"
 
 #. i18n: ectx: property (text), widget (QLabel, lblEmphasisCCIT_J17)
 #: plugins/codec_mp3/MP3EncoderDialogBase.ui:638
@@ -4325,7 +4349,7 @@ msgstr "CCIT J17"
 #: plugins/codec_mp3/MP3EncoderDialogBase.ui:657
 #, kde-format
 msgid "parameter for CCIT J17 emphasis"
-msgstr ""
+msgstr "CCIT J17 预加重参数"
 
 #. i18n: ectx: property (text), widget (QLabel, lblNoiseShaping)
 #: plugins/codec_mp3/MP3EncoderDialogBase.ui:667
@@ -4337,7 +4361,7 @@ msgstr "噪声整形："
 #: plugins/codec_mp3/MP3EncoderDialogBase.ui:686
 #, kde-format
 msgid "parameters for configuring noise shaping"
-msgstr ""
+msgstr "配置噪声整形的参数"
 
 #. i18n: ectx: property (text), widget (QLabel, lblCompatibility)
 #: plugins/codec_mp3/MP3EncoderDialogBase.ui:696
@@ -4367,7 +4391,7 @@ msgstr "版权："
 #: plugins/codec_mp3/MP3EncoderDialogBase.ui:770
 #, kde-format
 msgid "parameter for marking the file as copyrighted"
-msgstr ""
+msgstr "将文件标记为受版权保护的参数"
 
 #. i18n: ectx: property (text), widget (QLabel, lblOriginal)
 #: plugins/codec_mp3/MP3EncoderDialogBase.ui:786
@@ -4379,7 +4403,7 @@ msgstr "原始："
 #: plugins/codec_mp3/MP3EncoderDialogBase.ui:805
 #, kde-format
 msgid "parameter for marking the signal as original (not a copy)"
-msgstr ""
+msgstr "将信号标记为原始（非副本）的参数"
 
 #. i18n: ectx: property (text), widget (QLabel, lblProtect)
 #: plugins/codec_mp3/MP3EncoderDialogBase.ui:821
@@ -4403,7 +4427,7 @@ msgstr "追加："
 #: plugins/codec_mp3/MP3EncoderDialogBase.ui:879
 #, kde-format
 msgid "additional parameters to put at the start of the encoder command line"
-msgstr ""
+msgstr "放置在编码器命令行开头的附加参数"
 
 #. i18n: ectx: property (text), widget (QLabel, lblAppend)
 #: plugins/codec_mp3/MP3EncoderDialogBase.ui:889
@@ -4415,7 +4439,7 @@ msgstr "附加："
 #: plugins/codec_mp3/MP3EncoderDialogBase.ui:902
 #, kde-format
 msgid "additional parameters to append at the end of the encoder command line"
-msgstr ""
+msgstr "附加到编码器命令行末尾的附加参数"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab)
 #: plugins/codec_mp3/MP3EncoderDialogBase.ui:926
@@ -4433,7 +4457,7 @@ msgstr "编码器帮助："
 #: plugins/codec_mp3/MP3EncoderDialogBase.ui:957
 #, kde-format
 msgid "parameter for getting usage information of the encoder"
-msgstr ""
+msgstr "获取编码器使用说明的参数"
 
 #. i18n: ectx: property (text), widget (QLabel, lblEncoderInfo)
 #: plugins/codec_mp3/MP3EncoderDialogBase.ui:967
@@ -4445,13 +4469,13 @@ msgstr "版本信息："
 #: plugins/codec_mp3/MP3EncoderDialogBase.ui:1005
 #, kde-format
 msgid "parameter for getting the encoder version information"
-msgstr ""
+msgstr "获取编码器版本信息的参数"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, btTest)
 #: plugins/codec_mp3/MP3EncoderDialogBase.ui:1047
 #, kde-format
 msgid "try to encode some short test signal with the current settings"
-msgstr ""
+msgstr "尝试使用当前设置编码一段简短的测试信号"
 
 #. i18n: ectx: property (text), widget (QPushButton, btTest)
 #: plugins/codec_mp3/MP3EncoderDialogBase.ui:1050
@@ -4487,7 +4511,7 @@ msgstr "输入看上去不是一个 Ogg 比特流。"
 #: plugins/codec_ogg/OggDecoder.cpp:117
 #, kde-format
 msgid "Error reading first page of the Ogg bitstream data."
-msgstr ""
+msgstr "读取 Ogg 比特流数据的第一页时出错。"
 
 #: plugins/codec_ogg/OggDecoder.cpp:124
 #, kde-format
@@ -4515,12 +4539,12 @@ msgstr "错误：没有用于“%1”的编解码器可用"
 #: plugins/codec_ogg/OpusCommon.cpp:55 plugins/playback/PlayBack-Qt.cpp:120
 #, kde-format
 msgid "One or more invalid/out of range arguments."
-msgstr ""
+msgstr "一个或多个参数无效或超出范围。"
 
 #: plugins/codec_ogg/OpusCommon.cpp:58
 #, kde-format
 msgid "The mode struct passed is invalid."
-msgstr ""
+msgstr "传入的模式结构体无效。"
 
 #: plugins/codec_ogg/OpusCommon.cpp:61
 #, kde-format
@@ -4530,17 +4554,17 @@ msgstr "检测到内部错误。"
 #: plugins/codec_ogg/OpusCommon.cpp:64
 #, kde-format
 msgid "The compressed data passed is corrupted."
-msgstr ""
+msgstr "传入的压缩数据已损坏。"
 
 #: plugins/codec_ogg/OpusCommon.cpp:67
 #, kde-format
 msgid "Invalid/unsupported request number."
-msgstr ""
+msgstr "请求编号无效或不支持。"
 
 #: plugins/codec_ogg/OpusCommon.cpp:70
 #, kde-format
 msgid "A decoder structure is invalid or already freed."
-msgstr ""
+msgstr "解码器结构体无效或已被释放。"
 
 #: plugins/codec_ogg/OpusCommon.cpp:76
 #, kde-format
@@ -4550,12 +4574,12 @@ msgstr "解码器错误：%1"
 #: plugins/codec_ogg/OpusDecoder.cpp:154
 #, kde-format
 msgid "End of file before finding Opus Comment headers."
-msgstr ""
+msgstr "在找到 Opus 注释头之前到达文件末尾。"
 
 #: plugins/codec_ogg/OpusDecoder.cpp:358
 #, kde-format
 msgid "This Ogg bitstream does not contain valid Opus audio data."
-msgstr ""
+msgstr "此 Ogg 比特流不包含有效的 Opus 音频数据。"
 
 #: plugins/codec_ogg/OpusDecoder.cpp:405
 #, kde-format
@@ -4566,7 +4590,7 @@ msgstr "Opus 解码失败"
 #, kde-format
 msgctxt "%1=original bitrate, %2=new/limited bitrate"
 msgid "Bitrate %1 kBit/sec is out of range, limited to %2 kBit/sec"
-msgstr ""
+msgstr "比特率 %1 kBit/秒超出范围，已限制为 %2 kBit/秒"
 
 #: plugins/codec_ogg/OpusEncoder.cpp:197
 #, kde-format
@@ -4575,6 +4599,8 @@ msgid ""
 "Sample rate %1 samples/sec is out of range,\n"
 "supported are %2 ... %3 samples/sec."
 msgstr ""
+"采样率 %1 样本/秒超出范围，\n"
+"支持的采样率为 %2 到 %3 样本/秒。"
 
 #: plugins/codec_ogg/OpusEncoder.cpp:336 plugins/codec_ogg/OpusEncoder.cpp:355
 #, kde-format
@@ -4620,7 +4646,7 @@ msgstr "找到所有 Vorbis 头部之前文件结束了。"
 #, kde-format
 msgid ""
 "This codec supports only 1 ... 255 channels, %1 channels are not supported."
-msgstr ""
+msgstr "此编解码器仅支持 1 到 255 个声道，不支持 %1 个声道。"
 
 #: plugins/codec_ogg/VorbisEncoder.cpp:137
 #, kde-format
@@ -4628,6 +4654,8 @@ msgid ""
 "Ogg/Vorbis does not support ABR mode when using more than two channels. "
 "Switch to VBR mode with %1% and continue?"
 msgstr ""
+"Ogg/Vorbis 在使用超过两个声道时不支持 ABR 模式。是否切换到 %1% 的 VBR 模式并"
+"继续？"
 
 #: plugins/codec_ogg/VorbisEncoder.cpp:158
 #, kde-format
@@ -4635,13 +4663,15 @@ msgid ""
 "You have not selected any bitrate for the encoding. Do you want to continue "
 "and encode with %1 kBit/s or cancel and choose a different bitrate?"
 msgstr ""
+"您尚未选择编码的比特率。是否继续并以 %1 kBit/s 进行编码，还是取消并选择其他比"
+"特率？"
 
 #: plugins/codec_ogg/VorbisEncoder.cpp:224
 #, kde-format
 msgid ""
 "One or more encoding parameters are not supported. Please change the "
 "settings and try again."
-msgstr ""
+msgstr "不支持一个或多个编码参数。请更改设置并重试。"
 
 #: plugins/codec_wav/RIFFParser.cpp:117
 #, kde-format
@@ -4651,7 +4681,7 @@ msgstr "检测字节顺序 (标准查找)..."
 #: plugins/codec_wav/RIFFParser.cpp:146
 #, kde-format
 msgid "Detecting endianness (statistic search)..."
-msgstr ""
+msgstr "检测字节顺序 (统计查找)..."
 
 #: plugins/codec_wav/RIFFParser.cpp:542
 #, kde-format
@@ -4812,12 +4842,12 @@ msgstr "K3b 项目文件 (*.k3b)"
 #: plugins/export_k3b/K3BExportDialog.cpp:157
 #, kde-format
 msgid "Please choose a K3b project file name"
-msgstr ""
+msgstr "请选择 K3b 项目文件名"
 
 #: plugins/export_k3b/K3BExportDialog.cpp:161
 #, kde-format
 msgid "Please choose where to export the audio files"
-msgstr ""
+msgstr "请选择导出音频文件的位置"
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpInputSettings)
 #: plugins/export_k3b/K3BExportDialogBase.ui:35
@@ -4868,6 +4898,8 @@ msgid ""
 "disabled if nothing is selected or the selection already covers the whole "
 "file.</i>"
 msgstr ""
+"如果选中，<b>仅保存与当前选区重叠的块</b>，否则保存整个文件。<br><i>请注意，"
+"如果没有选中任何内容或选区已经覆盖整个文件，则此选项将被禁用。</i>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkSelectionOnly)
 #: plugins/export_k3b/K3BExportDialogBase.ui:86
@@ -4919,31 +4951,31 @@ msgstr "导出位置："
 #: plugins/export_k3b/K3BExportDialogBase.ui:154
 #, kde-format
 msgid "K3b Project File:"
-msgstr ""
+msgstr "K3b 项目文件："
 
 #. i18n: ectx: property (whatsThis), widget (KUrlRequester, fileUrlRequester)
 #: plugins/export_k3b/K3BExportDialogBase.ui:161
 #, kde-format
 msgid "Location to save the K3b project file"
-msgstr ""
+msgstr "保存 K3b 项目文件的位置"
 
 #. i18n: ectx: property (placeholderText), widget (KUrlRequester, fileUrlRequester)
 #: plugins/export_k3b/K3BExportDialogBase.ui:173
 #, kde-format
 msgid "Project File"
-msgstr ""
+msgstr "项目文件"
 
 #. i18n: ectx: property (whatsThis), widget (KUrlRequester, dirUrlRequester)
 #: plugins/export_k3b/K3BExportDialogBase.ui:180
 #, kde-format
 msgid "Location to export the audio files to"
-msgstr ""
+msgstr "导出音频文件的位置"
 
 #. i18n: ectx: property (placeholderText), widget (KUrlRequester, dirUrlRequester)
 #: plugins/export_k3b/K3BExportDialogBase.ui:189
 #, kde-format
 msgid "Export Location"
-msgstr ""
+msgstr "导出位置"
 
 #: plugins/export_k3b/K3BExportPlugin.cpp:276
 msgctxt "menu: /File/Save/Export to K3b Project..."
@@ -4983,6 +5015,9 @@ msgid ""
 "Bitrate is set to an average value,\n"
 "with optional upper and lower limit."
 msgstr ""
+"<b>平均比特率模式</b><br>\n"
+"比特率设置为平均值，\n"
+"可选上限和下限。"
 
 #. i18n: ectx: property (text), widget (QRadioButton, rbABR)
 #: plugins/fileinfo/CompressionWidgetBase.ui:58
@@ -5011,6 +5046,8 @@ msgid ""
 "<b>Variable Bitrate Mode</b><br>\n"
 "The bitrate is selected by an average quality."
 msgstr ""
+"<b>可变比特率模式</b><br>\n"
+"比特率根据平均质量进行选择。"
 
 #. i18n: ectx: property (text), widget (QRadioButton, rbVBR)
 #: plugins/fileinfo/CompressionWidgetBase.ui:95
@@ -5065,6 +5102,9 @@ msgid ""
 "well-known sample rates or you can enter\n"
 "any sample rate on your own."
 msgstr ""
+"在此您可以选择预定义的常用\n"
+"采样率之一，也可以自行输入\n"
+"任意采样率。"
 
 #. i18n: ectx: property (text), widget (QLabel, lblResolution)
 #: plugins/fileinfo/FileInfoDialog.cpp:240 plugins/newsignal/NewSigDlg.ui:206
@@ -5078,7 +5118,7 @@ msgstr "分辨率："
 msgid ""
 "Select a resolution in bits in which the file\n"
 "will be saved."
-msgstr ""
+msgstr "选择保存文件时的位分辨率。"
 
 #. i18n: ectx: property (text), widget (QLabel, lblChannels)
 #: plugins/fileinfo/FileInfoDialog.cpp:250 plugins/newsignal/NewSigDlg.ui:196
@@ -5492,6 +5532,8 @@ msgid ""
 "Create a list of keywords by going through all present file information and "
 "merge it with the current list of keywords."
 msgstr ""
+"<b>自动生成关键词</b><br>\n"
+"通过遍历所有现有的文件信息来创建关键词列表，并将其与当前的关键词列表合并。"
 
 #. i18n: ectx: property (text), widget (QPushButton, btAuto)
 #: plugins/fileinfo/KeywordWidgetBase.ui:69
@@ -5549,6 +5591,9 @@ msgid ""
 "Determines the highest audible frequency, higher\n"
 "frequencies will be cut off."
 msgstr ""
+"<b>截止频率</b>\n"
+"确定最高可听频率，高于此频率的\n"
+"信号将被截断。"
 
 #. i18n: ectx: property (windowTitle), widget (QDialog, NewSigDlg)
 #: plugins/newsignal/NewSigDlg.ui:15
@@ -5563,6 +5608,8 @@ msgid ""
 "<b>Sample rate</b><br>Here you can select one of the predefined well-known "
 "sample rates or you can enter any sample rate on your own."
 msgstr ""
+"<b>采样率</b><br>在此您可以选择预定义的常用采样率之一，也可以自行输入任意采样"
+"率。"
 
 #. i18n: ectx: property (text), widget (QLabel, lblSamplesPerSecond)
 #: plugins/newsignal/NewSigDlg.ui:168 plugins/record/RecordDlg.ui:670
@@ -5590,6 +5637,8 @@ msgid ""
 "<b>Number of Tracks</b><br>Select a number of tracks of the new signal. If "
 "you are not sure now, you can add or delete tracks later in the program."
 msgstr ""
+"<b>音轨数</b><br>选择新信号的音轨数量。如果您现在不确定，可以在稍后在程序中增"
+"加或删除音轨。"
 
 #. i18n: ectx: property (whatsThis), widget (QSpinBox, sbResolution)
 #: plugins/newsignal/NewSigDlg.ui:301
@@ -5599,12 +5648,14 @@ msgid ""
 "saved. However, Kwave always uses 24 bits as its own internal resolution to "
 "give the best results when processing the audio data."
 msgstr ""
+"<b>分辨率</b><br>选择保存文件的位分辨率。不过，Kwave 始终使用 24 位作为其内部"
+"分辨率，以便在处理音频数据时获得最佳效果。"
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, rbTime)
 #: plugins/newsignal/NewSigDlg.ui:347
 #, kde-format
 msgid "Select this to set the length of the file by time"
-msgstr ""
+msgstr "选择此项以按时间设置文件长度"
 
 #. i18n: ectx: property (text), widget (QRadioButton, rbTime)
 #: plugins/newsignal/NewSigDlg.ui:350
@@ -5646,7 +5697,7 @@ msgstr "最大"
 #: plugins/newsignal/NewSigDlg.ui:571
 #, kde-format
 msgid "Sets the file size by the percentage of the possible maximum"
-msgstr ""
+msgstr "按可能的最大值的百分比设置文件大小"
 
 #: plugins/newsignal/NewSignalDialog.cpp:327
 #, kde-format
@@ -5671,7 +5722,7 @@ msgstr "模式"
 #: plugins/noise/NoiseDlg.ui:54
 #, kde-format
 msgid "add a noise level by percentage"
-msgstr ""
+msgstr "按百分比添加噪音水平"
 
 #. i18n: ectx: property (whatsThis), widget (QRadioButton, rbPercentage)
 #: plugins/noise/NoiseDlg.ui:58
@@ -5681,6 +5732,8 @@ msgid ""
 "level.\n"
 "For example: \"1 %\", \"15%\" or \"100%\""
 msgstr ""
+"添加以相对于最大音量级别的百分比表示的噪音水平。\n"
+"例如：“1 %”、“15%”或“100%”"
 
 #. i18n: ectx: property (text), widget (QRadioButton, rbPercentage)
 #: plugins/noise/NoiseDlg.ui:61 plugins/volume/VolumeDlg.ui:91
@@ -5701,6 +5754,8 @@ msgid ""
 "adds a noise level in logarithmic scale (decibel).\n"
 "For example: \"-3 dB\", \"- 6 dB\"."
 msgstr ""
+"以对数刻度（分贝）添加噪音水平。\n"
+"例如：“-3 dB”、“-6 dB”。"
 
 #. i18n: ectx: property (text), widget (QRadioButton, rbLogarithmic)
 #: plugins/noise/NoiseDlg.ui:84 plugins/volume/VolumeDlg.ui:111
@@ -5764,6 +5819,8 @@ msgid ""
 "Determines the center of the frequency range that\n"
 "should be removed."
 msgstr ""
+"<b>中心频率</b>\n"
+"确定要去除的频率范围的中心。"
 
 #. i18n: ectx: property (toolTip), widget (QSlider, slider_2)
 #. i18n: ectx: property (toolTip), widget (QSpinBox, spinbox_2)
@@ -5783,6 +5840,8 @@ msgid ""
 "Determines the width of the frequency range that\n"
 "should be removed."
 msgstr ""
+"<b>带宽</b>\n"
+"确定要去除的频率范围的宽度。"
 
 #. i18n: ectx: property (windowTitle), widget (QDialog, PitchShiftDlg)
 #: plugins/pitch_shift/PitchShiftDlg.ui:20
@@ -5815,6 +5874,8 @@ msgid ""
 "audio data are before they get processed by the pitch shift. If your audio "
 "data sounds interrupted, you might get better result with higher values."
 msgstr ""
+"<b>斩波频率</b><br>此设置决定了音频数据在通过音高转换处理前的片段大小。如果您"
+"的音频数据听起来有中断感，使用较高的值可能会获得更好的效果。"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel2)
 #: plugins/pitch_shift/PitchShiftDlg.ui:136
@@ -5843,6 +5904,8 @@ msgid ""
 "Sets the speed to a relative percentage of the original speed.\n"
 "For example: \"50 %\", \"75%\" or \"125%\""
 msgstr ""
+"将速度设置为原始速度的相对百分比。\n"
+"例如：“50 %”、“75%”或“125%”"
 
 #. i18n: ectx: property (text), widget (QRadioButton, rbPercentage)
 #: plugins/pitch_shift/PitchShiftDlg.ui:222
@@ -5863,6 +5926,8 @@ msgid ""
 "Increments or decrements the speed by a factor.\n"
 "For example: \"x1\", \"x2\", \"/ 4\""
 msgstr ""
+"按因子增加或减少速度。\n"
+"例如：“x1”、“x2”、“/ 4”"
 
 #. i18n: ectx: property (text), widget (QRadioButton, rbFactor)
 #: plugins/pitch_shift/PitchShiftDlg.ui:239
@@ -5882,6 +5947,8 @@ msgid ""
 "is not present in your kernel or it is not\n"
 "properly configured."
 msgstr ""
+"I/O 错误。可能您的内核中不存在该驱动程序，\n"
+"或者它没有正确配置。"
 
 #: plugins/playback/PlayBack-ALSA.cpp:625 plugins/playback/PlayBack-OSS.cpp:146
 #, kde-format
@@ -5892,6 +5959,10 @@ msgid ""
 "the program by calling: \"fuser -v %1\"\n"
 "on the command line.)"
 msgstr ""
+"设备正忙。可能其他应用程序\n"
+"当前正在使用它。请稍后重试。\n"
+"（提示：您可以在命令行中调用：“fuser -v %1”\n"
+"来查找该程序的名称和进程 ID。）"
 
 #: plugins/playback/PlayBack-ALSA.cpp:633
 #, kde-format
@@ -5920,7 +5991,7 @@ msgstr "子设备 %1："
 #: plugins/playback/PlayBack-ALSA.cpp:1021 plugins/record/Record-ALSA.cpp:1203
 #, kde-format
 msgid "Virtual / ALSA Plugins"
-msgstr ""
+msgstr "虚拟 / ALSA 插件"
 
 #: plugins/playback/PlayBack-OSS.cpp:164
 #, kde-format
@@ -5966,7 +6037,7 @@ msgstr "任何设备 (*)"
 #: plugins/playback/PlayBack-PulseAudio.cpp:367
 #, kde-format
 msgid "%1 channels are not supported, maximum is 255"
-msgstr ""
+msgstr "不支持 %1 个声道，最多为 255 个"
 
 #: plugins/playback/PlayBack-PulseAudio.cpp:374
 #, kde-format
@@ -5976,7 +6047,7 @@ msgstr "连接到 PulseAudio 服务器失败。"
 #: plugins/playback/PlayBack-PulseAudio.cpp:380
 #, kde-format
 msgid "The PulseAudio device '%1' is unknown or no longer connected"
-msgstr ""
+msgstr "PulseAudio 设备“%1”未知或已断开连接"
 
 #: plugins/playback/PlayBack-PulseAudio.cpp:424
 #, kde-format
@@ -6006,12 +6077,12 @@ msgstr "默认设备"
 #: plugins/playback/PlayBack-Qt.cpp:132
 #, kde-format
 msgid "The audio device '%1' is unknown or no longer connected"
-msgstr ""
+msgstr "音频设备“%1”未知或已断开连接"
 
 #: plugins/playback/PlayBack-Qt.cpp:159
 #, kde-format
 msgid "format not supported"
-msgstr ""
+msgstr "格式不受支持"
 
 #: plugins/playback/PlayBack-Qt.cpp:234
 #, kde-format
@@ -6075,6 +6146,8 @@ msgid ""
 "suitable for the chosen playback method. If your device is not listed here, "
 "you can enter a device name on your own or search through the filesystem.</p>"
 msgstr ""
+"<b>设备：</b><p>此列表显示了适合所选播放方式的一些已知播放设备。如果您的设备"
+"未列在此处，您可以自行输入设备名称或通过文件系统进行搜索。</p>"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, btSelectDevice)
 #. i18n: ectx: property (toolTip), widget (QPushButton, btSourceSelect)
@@ -6091,6 +6164,8 @@ msgid ""
 "<b>Select...</b><p>Choose a device name on the harddisk, if your device is "
 "not already listed in the list of devices.</p>"
 msgstr ""
+"<b>选择...</b><p>如果您的设备尚未列在设备列表中，请在硬盘上选择一个设备名称。"
+"</p>"
 
 #. i18n: ectx: property (toolTip), widget (KComboBox, cbMethod)
 #: plugins/playback/PlayBackDlg.ui:121
@@ -6116,6 +6191,16 @@ msgid ""
 "<p><b><i>PulseAudio</i></b>: The preferred way of doing playback in KDE. "
 "Multiple applications can play at the same time.</p>"
 msgstr ""
+"<b>播放方式：</b><p>选择用于播放的方式或系统。根据编译选项，您可以选择以下方"
+"法之一：</p>\n"
+"<p><b><i>OSS (Open Sound System)</i></b>：最古老的 Linux 实现，支持单声道和立"
+"体声输出。自 Linux 内核 2.6 起已被弃用，但仍广泛使用。可能会与 PulseAudio 或"
+"其他声音应用程序发生冲突，一次只能有一个应用程序使用 OSS 播放！</p>\n"
+"<p><b><i>ALSA (Advanced Linux Sound Architecture)</i></b>：取代了 OSS，支持更"
+"多特性和更多硬件。可能会像 OSS 一样与其他应用程序发生冲突，但有一个名为 "
+"<i>dmix</i> 的插件作为解决办法。</p>\n"
+"<p><b><i>PulseAudio</i></b>：KDE 中首选的播放方式。多个应用程序可以同时播放。"
+"</p>"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel1)
 #: plugins/playback/PlayBackDlg.ui:137
@@ -6152,6 +6237,9 @@ msgid ""
 "update of the playback position and the real sound output. If you encounter "
 "dropouts you should increase this setting a bit.</p>"
 msgstr ""
+"<b>缓冲区大小：</b><p>为播放选择一个缓冲区大小。您应该将此数值设置得尽可能"
+"小，以减少播放延迟。延迟是指用户界面操作（如开始/停止播放、更新播放位置）与实"
+"际声音输出之间的时间差。如果遇到声音中断，您应该稍微增加此设置。</p>"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel5)
 #. i18n: ectx: property (text), widget (QLabel, textLabel2)
@@ -6170,7 +6258,7 @@ msgstr "采样位数："
 #: plugins/playback/PlayBackDlg.ui:280
 #, kde-format
 msgid "Playback resolution in bits per sample"
-msgstr ""
+msgstr "播放分辨率，单位为每样本位数"
 
 #. i18n: ectx: property (whatsThis), widget (KComboBox, cbBitsPerSample)
 #: plugins/playback/PlayBackDlg.ui:283
@@ -6182,6 +6270,9 @@ msgid ""
 "resolution (24 bit) to the setting you specify. Higher resolutions mean "
 "better audio quality.</p>"
 msgstr ""
+"<b>每样本位数：</b><p>在此可以选择您的播放设备所支持的位分辨率之一。这不一定"
+"与音频文件中的分辨率相同，Kwave 会自动从其内部分辨率（24 位）抖动到您指定的设"
+"置。更高的分辨率意味着更好的音频质量。</p>"
 
 #. i18n: ectx: property (toolTip), widget (QSpinBox, sbChannels)
 #: plugins/playback/PlayBackDlg.ui:325
@@ -6201,6 +6292,10 @@ msgid ""
 "50% of the second track, the right channel will also contain 50% of the "
 "second track and the third track.</p>"
 msgstr ""
+"<b>声道：</b><p>用于播放的声道数量。这不一定必须与当前文件中的音轨数量相同。"
+"Kwave 会自动将文件的音轨混合到您在此指定的声道中。</p><p><i>例如：</i>如果您"
+"有三个音轨并将播放设置为“立体声”，则左声道将包含第一个音轨 + 第二个音轨的 "
+"50%，右声道也将包含第二个音轨的 50% 和第三个音轨。</p>"
 
 #. i18n: ectx: property (text), widget (Kwave::TreeWidgetWrapper, listDevices)
 #: plugins/playback/PlayBackDlg.ui:388
@@ -6221,6 +6316,8 @@ msgid ""
 "<b>Test</b><p>Try to play a short sound using the current settings.</"
 "p><p><i>(Sorry, not implemented yet!)</i></p>"
 msgstr ""
+"<b>测试</b><p>尝试使用当前设置播放一段短声音。</p><p><i>（抱歉，尚未实现！）"
+"</i></p>"
 
 #. i18n: ectx: property (text), widget (QPushButton, btTest)
 #: plugins/playback/PlayBackDlg.ui:464
@@ -6244,6 +6341,8 @@ msgid ""
 "You should now hear a %1 Hz test tone.<br/><br/>(If you hear clicks or "
 "dropouts, please increase<br/>the buffer size and try again)"
 msgstr ""
+"您现在应该能听到 %1 Hz 的测试音。<br/><br/>（如果您听到咔哒声或声音中断，请增"
+"大<br/>缓冲区大小并重试）"
 
 #: plugins/record/LevelMeter.cpp:280 plugins/record/LevelMeter.cpp:304
 #, kde-format
@@ -6397,7 +6496,7 @@ msgstr[0] "%1 秒"
 #, kde-format
 msgctxt "%1=days; %2=hours; %3=minutes; %4=seconds"
 msgid "Waiting for start in %1%2%3%4..."
-msgstr ""
+msgstr "等待开始，剩余 %1%2%3%4..."
 
 #: plugins/record/RecordDialog.cpp:1218
 #, kde-format
@@ -6436,6 +6535,9 @@ msgid ""
 "already a few seconds before you press the record button. <i>(For example "
 "when recording from radio)</i>"
 msgstr ""
+"使用<b>预录音</b>时，Kwave 在真正的录音开始前就已经在内部进行录制了。如果您想"
+"在按下录音按钮之前几秒就开始录音，这个功能非常有用。<i>（例如从收音机录音时）"
+"</i>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkRecordPre)
 #: plugins/record/RecordDlg.ui:78
@@ -6455,7 +6557,7 @@ msgstr "限制录音时间"
 msgid ""
 "If checked, the <b>Record time</b> is limited and recording will "
 "automatically stop when the selected time is reached."
-msgstr ""
+msgstr "选中后，<b>录音时间</b>将受到限制，并在达到所选时间时自动停止录音。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkRecordTime)
 #: plugins/record/RecordDlg.ui:97
@@ -6476,6 +6578,7 @@ msgid ""
 "If the <b>Record trigger</b> is enabled, recording will start as soon as the "
 "volume of the input signal goes over the selected level."
 msgstr ""
+"如果启用了<b>录音触发</b>，则当输入信号的音量超过所选电平时，录音将立即开始。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkRecordTrigger)
 #: plugins/record/RecordDlg.ui:116
@@ -6515,6 +6618,8 @@ msgid ""
 "Please note that if the time is in the past, the recording will be started "
 "immediately or as soon as the defined trigger level is reached (if enabled)."
 msgstr ""
+"选中后，将在给定的日期和时间开始录音。请注意，如果该时间已经过去，录音将立即"
+"开始，或者在达到定义的触发电平后立即开始（如果已启用）。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkRecordStartTime)
 #: plugins/record/RecordDlg.ui:359
@@ -6572,6 +6677,7 @@ msgid ""
 "<b>Sample rate</b><br>Here you can select one of the predefined well-known "
 "sample rates that your sound card supports."
 msgstr ""
+"<b>采样率</b><br>在此可以选择您的声卡所支持的、预先定义好的常用采样率之一。"
 
 #. i18n: ectx: property (whatsThis), widget (QSpinBox, sbFormatTracks)
 #: plugins/record/RecordDlg.ui:718
@@ -6579,7 +6685,7 @@ msgstr ""
 msgid ""
 "<b>Number of channels</b><br>Select a number of channels, e.g. for mono or "
 "stereo recording."
-msgstr ""
+msgstr "<b>声道数</b><br>选择声道数量，例如单声道或立体声录音。"
 
 #. i18n: ectx: property (text), widget (QLabel, lblTracksVerbose)
 #: plugins/record/RecordDlg.ui:755
@@ -6599,7 +6705,7 @@ msgstr "压缩："
 msgid ""
 "<b>Compression</b><br>Here you can select one of the compression types if "
 "your audio hardware supports it."
-msgstr ""
+msgstr "<b>压缩</b><br>如果您的音频硬件支持，可在此选择其中一种压缩类型。"
 
 #. i18n: ectx: property (whatsThis), widget (KComboBox, cbFormatSampleFormat)
 #: plugins/record/RecordDlg.ui:860
@@ -6609,6 +6715,8 @@ msgid ""
 "your audio hardware supports. This normally has no big influence on the "
 "result, so you can just leave it as it is."
 msgstr ""
+"<b>采样格式</b><br>在此可以选择您的音频硬件所支持的采样格式之一。这通常对结果"
+"没有太大影响，因此您可以保持原样。"
 
 #. i18n: ectx: property (text), widget (QLabel, lblSampleFormat)
 #: plugins/record/RecordDlg.ui:883

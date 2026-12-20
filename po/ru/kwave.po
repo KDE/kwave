@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-07 00:47+0000\n"
-"PO-Revision-Date: 2026-11-11 22:57+0200\n"
+"PO-Revision-Date: 2026-12-19 09:39+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -2036,7 +2036,7 @@ msgstr "Ожидаемая длительность файла в отсчёта
 
 #: libkwave/FileInfo.cpp:143
 msgid "Filename"
-msgstr "Имя файла:"
+msgstr "Имя файла"
 
 #: libkwave/FileInfo.cpp:144
 msgid "Name of the opened file"
@@ -2044,7 +2044,7 @@ msgstr "Имя открытого файла"
 
 #: libkwave/FileInfo.cpp:147
 msgid "File Size"
-msgstr "Размер файла:"
+msgstr "Размер файла"
 
 #: libkwave/FileInfo.cpp:148
 msgid "Size of the file in bytes"
@@ -2146,7 +2146,7 @@ msgstr ""
 
 #: libkwave/FileInfo.cpp:194
 msgid "Mime Type"
-msgstr "Тип MIME:"
+msgstr "Тип MIME"
 
 #: libkwave/FileInfo.cpp:195
 msgid "Mime type of the file format"
@@ -2238,7 +2238,7 @@ msgid ""
 "In an audio book it would be the actor who did the reading."
 msgstr ""
 "Исполнитель(и) произведения. Для классической\n"
-"музыки это могут быть дирижер, оркестр, солисты.\n"
+"музыки это могут быть дирижёр, оркестр, солисты.\n"
 "Для аудиокниги это может быть диктор, начитавший текст."
 
 #: libkwave/FileInfo.cpp:239
@@ -5038,13 +5038,13 @@ msgstr ""
 #: plugins/export_k3b/K3BExportDialogBase.ui:134
 #, kde-format
 msgid "Overwrite Existing Files"
-msgstr "перезаписывать существующие файлы"
+msgstr "Перезаписывать существующие файлы"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, cbOverwritePolicy)
 #: plugins/export_k3b/K3BExportDialogBase.ui:139
 #, kde-format
 msgid "Use new File Names"
-msgstr "использовать новые имена файлов"
+msgstr "Использовать новые имена файлов"
 
 #. i18n: ectx: property (text), widget (QLabel, lblDirectory)
 #. i18n: ectx: property (text), widget (QLabel, lblLocation)
@@ -5250,7 +5250,7 @@ msgstr ""
 #: plugins/fileinfo/FileInfoDialog.cpp:263
 #, kde-format
 msgid "Length:"
-msgstr "Продолжительность:"
+msgstr "Длительность:"
 
 #: plugins/fileinfo/FileInfoDialog.cpp:266
 #, kde-format
@@ -6479,8 +6479,8 @@ msgid ""
 "You should now hear a %1 Hz test tone.<br/><br/>(If you hear clicks or "
 "dropouts, please increase<br/>the buffer size and try again)"
 msgstr ""
-"Сейчас вы услышите тестовый тон %1 Гц.<br/><br/>(Если слышны щелчки "
-"илипаузы, следует увеличить<br/>размер буфера и попробовать снова)"
+"Сейчас вы услышите тестовый тон %1 Гц.<br/><br/>(Если слышны щелчки или "
+"паузы, следует увеличить<br/>размер буфера и попробовать снова)"
 
 #: plugins/record/LevelMeter.cpp:280 plugins/record/LevelMeter.cpp:304
 #, kde-format
@@ -7183,13 +7183,13 @@ msgstr ""
 #: plugins/saveblocks/SaveBlocksDialogBase.ui:89
 #, kde-format
 msgid "Continue after highest index"
-msgstr "продолжать нумерацию"
+msgstr "Продолжать нумерацию"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, cbNumbering)
 #: plugins/saveblocks/SaveBlocksDialogBase.ui:94
 #, kde-format
 msgid "Always start with 1, overwrite if necessary"
-msgstr "всегда начинать с 1, перезаписывать при необходимости"
+msgstr "Всегда начинать с 1, перезаписывать при необходимости"
 
 #. i18n: ectx: property (text), widget (QLabel, lblExtension)
 #: plugins/saveblocks/SaveBlocksDialogBase.ui:102
@@ -7287,7 +7287,7 @@ msgstr "Размер растрового изображения: %1x%2"
 #: plugins/sonagram/SonagramDlg.ui:20
 #, kde-format
 msgid "Set FFT/Time Resolution Parameters"
-msgstr "Параметры сонограммы"
+msgstr "Параметры сонаграммы"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox3)
 #: plugins/sonagram/SonagramDlg.ui:32

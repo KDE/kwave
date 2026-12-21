@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-11 01:00+0000\n"
-"PO-Revision-Date: 2026-12-07 17:49+0300\n"
+"PO-Revision-Date: 2026-12-20 13:29+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -6118,7 +6118,7 @@ msgstr "%1 Hz çalma hızı desteklenmiyor"
 #: plugins/playback/PlayBack-OSS.cpp:210
 #, kde-format
 msgid "Unusable buffer size: %1"
-msgstr "Kullanılamaz arabellek boyutu: %1"
+msgstr "Kullanılamaz ara bellek boyutu: %1"
 
 #: plugins/playback/PlayBack-OSS.cpp:404
 #, kde-format
@@ -6332,7 +6332,7 @@ msgstr "256 bayt"
 #: plugins/playback/PlayBackDlg.ui:187
 #, kde-format
 msgid "Size of the playback buffer in bytes"
-msgstr "Bayt türünden çalma arabelleği boyutu"
+msgstr "Bayt türünden çalma ara belleği boyutu"
 
 #. i18n: ectx: property (whatsThis), widget (QSlider, slBufferSize)
 #: plugins/playback/PlayBackDlg.ui:190
@@ -6344,7 +6344,7 @@ msgid ""
 "update of the playback position and the real sound output. If you encounter "
 "dropouts you should increase this setting a bit.</p>"
 msgstr ""
-"<b>Arabellek Boyutu:</b><p>Çalma için arabellek boyutu seçiniz. Çalmadaki "
+"<b>ara bellek Boyutu:</b><p>Çalma için ara bellek boyutu seçiniz. Çalmadaki "
 "gecikmeyi indirgemek için olabildiğince küçük seçmelisiniz. Bu gecikme "
 "çalmayı başlatma/durdurma, çalmanın konumunu güncelleme ve gerçek ses çıkışı "
 "gibi kullanıcı arabirim eylemleri arasındaki oluşan gecikmedir. Yarıda "
@@ -6355,7 +6355,7 @@ msgstr ""
 #: plugins/playback/PlayBackDlg.ui:220 plugins/record/RecordDlg.ui:990
 #, kde-format
 msgid "Buffer size:"
-msgstr "Arabellek boyutu:"
+msgstr "Ara bellek boyutu:"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel3)
 #: plugins/playback/PlayBackDlg.ui:256
@@ -6455,7 +6455,7 @@ msgid ""
 "dropouts, please increase<br/>the buffer size and try again)"
 msgstr ""
 "Şimdi %1 Hz sınama tonunu duymanız gerekiyor.<br/><br/>(Eğer tıklamaları ve "
-"ya bırakma seslerini<br/> duyuyorsanız lütfen arabellek boyutunu artırarak "
+"ya bırakma seslerini<br/> duyuyorsanız lütfen ara bellek boyutunu artırarak "
 "yeniden deneyin)"
 
 #: plugins/record/LevelMeter.cpp:280 plugins/record/LevelMeter.cpp:304
@@ -6868,7 +6868,7 @@ msgstr ""
 #: plugins/record/RecordDlg.ui:1000
 #, kde-format
 msgid "Buffer count:"
-msgstr "Arabellek sayısı:"
+msgstr "Ara bellek sayısı:"
 
 #. i18n: ectx: property (toolTip), widget (KComboBox, cbMethod)
 #: plugins/record/RecordDlg.ui:1022
@@ -6945,7 +6945,7 @@ msgstr "Aygıt"
 #: plugins/record/RecordDlg.ui:1204
 #, kde-format
 msgid "Buffer:"
-msgstr "Arabellek:"
+msgstr "Ara bellek:"
 
 #. i18n: ectx: property (text), widget (QLabel, lbl_level_meter)
 #: plugins/record/RecordDlg.ui:1236
@@ -7043,7 +7043,7 @@ msgstr "“%1” biçimi başarısız oldu, “%2” kullanılıyor"
 #: plugins/record/RecordPlugin.cpp:967
 #, kde-format
 msgid "The current sample format is not supported!"
-msgstr "Mevcut örnek biçimi desteklenmiyor!"
+msgstr "Geçerli örnek biçimi desteklenmiyor!"
 
 #: plugins/record/RecordPlugin.cpp:980
 #, kde-format
@@ -7055,7 +7055,7 @@ msgstr "Geçerli sıkıştırma türü desteklenmiyor!"
 msgid ""
 "Buffer overrun. Please increase the number and/or size of the record buffers."
 msgstr ""
-"Arabellek aşımı. Lütfen kayıt arabelleklerinin sayısını ve/veya boyutunu "
+"Ara bellek aşımı. Lütfen kayıt ara belleklerinin sayısını ve/veya boyutunu "
 "artırın."
 
 #: plugins/record/RecordPlugin.cpp:1122

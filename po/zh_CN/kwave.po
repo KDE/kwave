@@ -219,7 +219,7 @@ msgstr "标记倒计时"
 #: kwave/main.cpp:86
 #, kde-format
 msgid "https://markpenner.space"
-msgstr ""
+msgstr "https://markpenner.space"
 
 #: kwave/main.cpp:90
 #, kde-format
@@ -1301,7 +1301,7 @@ msgstr "#%1 (%2)"
 #, kde-format
 msgctxt "list menu entry of a label, without description, %1=index"
 msgid "#%1"
-msgstr ""
+msgstr "#%1"
 
 #: kwave/ZoomToolBar.cpp:64 kwave/ZoomToolBar.cpp:65
 #, kde-format
@@ -1490,6 +1490,9 @@ msgid ""
 "the whole file or by an absolute sample position. However, internally Kwave "
 "always uses the position in samples."
 msgstr ""
+"<b>标签位置：</b><br>\n"
+"在此可以设置标签的位置，可按时间、按整个文件的百分比或按绝对采样位置来指定。"
+"不过，Kwave 内部始终使用采样位置。"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel1_2)
 #: libgui/LabelPropertiesWidgetBase.ui:51
@@ -1510,6 +1513,8 @@ msgid ""
 "<b>label description:</b><br>\n"
 "Here you can enter some short text to describe the label."
 msgstr ""
+"<b>标签描述：</b><br>\n"
+"在此可以输入简短的文字来描述该标签。"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel1)
 #: libgui/LabelPropertiesWidgetBase.ui:72
@@ -1538,6 +1543,9 @@ msgid ""
 "position. Lower index means 'left', higher index means 'right'. You cannot "
 "change the index itself, but change the label's position."
 msgstr ""
+"<b>标签索引</b><br>\n"
+"这只是标签的数字索引，从 0 开始，按位置排序。索引越小越靠“左”，索引越大越"
+"靠“右”。您无法直接修改索引本身，只能通过修改标签的位置来改变它。"
 
 #: libgui/SelectionBorderItem.cpp:60
 #, kde-format
@@ -1653,7 +1661,7 @@ msgstr "100%"
 #: libgui/SelectTimeWidgetBase.ui:387
 #, kde-format
 msgid "sets the selection by the percentage of the whole signal"
-msgstr ""
+msgstr "按整个信号的百分比设置选区"
 
 #: libgui/SignalWidget.cpp:189
 #, kde-format
@@ -1813,7 +1821,7 @@ msgstr "专辑"
 msgid ""
 "Name of the album if the source is an album\n"
 "that consist of more media."
-msgstr ""
+msgstr "如果来源是包含多个媒体的专辑，则为该专辑的名称。"
 
 #: libkwave/FileInfo.cpp:42
 msgid "Annotation"
@@ -1826,6 +1834,8 @@ msgid ""
 "each sentence with a period. Do not include newline\n"
 "characters!"
 msgstr ""
+"提供关于该文件或文件主题的一般性注释。如果注释包含多个句子，请在每个句子末尾"
+"加上句号。不要包含换行符！"
 
 #: libkwave/FileInfo.cpp:50
 msgid "Archival location"
@@ -1845,6 +1855,8 @@ msgid ""
 "subject of the file.\n"
 "Example: 'van Beethoven, Ludwig'"
 msgstr ""
+"标识该文件原始主题的创作者姓名。\n"
+"示例：“van Beethoven, Ludwig”"
 
 #: libkwave/FileInfo.cpp:60
 msgid "Lower Bitrate"
@@ -1910,7 +1922,7 @@ msgstr "委托"
 msgid ""
 "Lists the name of the person or organization\n"
 "that commissioned the subject of the file."
-msgstr ""
+msgstr "列出委托创作该文件主题的个人或组织名称。"
 
 #: libkwave/FileInfo.cpp:96
 msgid "Comments"
@@ -1926,7 +1938,7 @@ msgstr "压缩"
 msgid ""
 "Sets a mode for compressing the audio\n"
 "data to reduce disk space."
-msgstr ""
+msgstr "设置用于压缩音频数据的模式，以减少磁盘空间占用。"
 
 #: libkwave/FileInfo.cpp:109
 msgid "Contact"
@@ -1938,6 +1950,8 @@ msgid ""
 "the track. This could be a URL, an email address, the\n"
 "physical address of the producing label."
 msgstr ""
+"该音轨创作者或发行方的联系信息。可以是 URL、电子邮件地址，或制作厂牌的物理地"
+"址。"
 
 #: libkwave/FileInfo.cpp:115
 msgid "Copyright"
@@ -1950,6 +1964,8 @@ msgid ""
 "by a space.\n"
 "Example: 'Copyright Linux community 2002'"
 msgstr ""
+"记录该文件的版权信息。如果有多个版权信息，请用分号加空格分隔。\n"
+"示例：“Copyright Linux community 2002”"
 
 #: libkwave/FileInfo.cpp:123
 msgid "Copyrighted"
@@ -1968,6 +1984,8 @@ msgid ""
 "Specifies the date the subject of the file was created.\n"
 "Example: '2001-12-24'"
 msgstr ""
+"指定该文件主题的创建日期。\n"
+"示例：“2001-12-24”"
 
 #: libkwave/FileInfo.cpp:133
 msgid "Engineer"
@@ -1979,6 +1997,8 @@ msgid ""
 "If there are multiple engineers, separate the names by\n"
 "a semicolon and a blank."
 msgstr ""
+"显示处理该文件的工程师姓名。\n"
+"如果有多个工程师，请用分号加空格分隔各姓名。"
 
 #: libkwave/FileInfo.cpp:139
 msgid "Estimated Length"
@@ -2018,11 +2038,11 @@ msgstr ""
 
 #: libkwave/FileInfo.cpp:156
 msgid "ID3 Tags"
-msgstr ""
+msgstr "ID3 标签"
 
 #: libkwave/FileInfo.cpp:157
 msgid "List of ID3 Tags"
-msgstr ""
+msgstr "ID3 标签列表"
 
 #: libkwave/FileInfo.cpp:160
 msgid "ISRC"
@@ -2034,6 +2054,8 @@ msgid ""
 "for more information on ISRC numbers.\n"
 "http://www.ifpi.org/site-content/online/isrc_intro.html"
 msgstr ""
+"曲目的 ISRC 号码；有关 ISRC 号码的更多信息，请参阅 ISRC 介绍页面。http://www."
+"ifpi.org/site-content/online/isrc_intro.html"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, KeywordWidgetBase)
 #: libkwave/FileInfo.cpp:166 plugins/fileinfo/KeywordWidgetBase.ui:14
@@ -2045,7 +2067,7 @@ msgstr "关键字"
 msgid ""
 "Provides a list of keywords that refer to the\n"
 "file or subject of the file."
-msgstr ""
+msgstr "提供一组指向该文件或文件主题的关键词。"
 
 #: libkwave/FileInfo.cpp:171
 msgid "Labels"
@@ -2072,6 +2094,9 @@ msgid ""
 "See http://www.eff.org/IP/Open_licenses/eff_oal.html\n"
 "for details'), etc."
 msgstr ""
+"许可证信息，例如，“保留所有权利”、“允许任何使用”，许可证的URL，或者EFF开放音"
+"频许可证（“根据开放音频许可证条款分发。详情请见 http://www.eff.org/IP/"
+"Open_licenses/eff_oal.html”）等。"
 
 #: libkwave/FileInfo.cpp:188
 msgid "Medium"
@@ -2083,6 +2108,8 @@ msgid ""
 "where it was first recorded.\n"
 "Example: 'orchestra'"
 msgstr ""
+"描述该文件的原始主题，即其首次录制的地点。\n"
+"示例：“orchestra”"
 
 #: libkwave/FileInfo.cpp:194
 msgid "Mime Type"
@@ -2175,6 +2202,8 @@ msgid ""
 "music this would be the conductor, orchestra, soloists.\n"
 "In an audio book it would be the actor who did the reading."
 msgstr ""
+"演绎该作品的艺术家。在古典音乐中，这可以是指挥、\n"
+"管弦乐团或独奏者。在有声读物中，则是朗读的演员。"
 
 #: libkwave/FileInfo.cpp:239
 msgid "Private"
@@ -2194,6 +2223,8 @@ msgid ""
 "file was originally intended for.\n"
 "Example: 'Linux audio collection'"
 msgstr ""
+"指定该文件最初拟用的名称或标题。\n"
+"示例：“Linux audio collection”"
 
 #: libkwave/FileInfo.cpp:249
 msgid "Sample Format"
@@ -2204,6 +2235,8 @@ msgid ""
 "Format used for storing the digitized audio samples.\n"
 "Example: '32-bit IEEE floating-point'"
 msgstr ""
+"用于存储数字化音频样本的格式。\n"
+"示例：“32-bit IEEE floating-point”"
 
 #: libkwave/FileInfo.cpp:254
 msgid "Sample Rate"
@@ -6731,6 +6764,8 @@ msgid ""
 "<b>Resolution</b><br>Select a resolution in bits in which the file will be "
 "recorded. Higher values give better quality but also more system load."
 msgstr ""
+"<b>位深度</b><br>选择录制文件时使用的位深度（以位为单位）。数值越高，音质越"
+"好，但系统负载也越大。"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel1_4)
 #: plugins/record/RecordDlg.ui:1000
@@ -6757,6 +6792,13 @@ msgid ""
 "<p><b><i>ALSA (Advanced Linux Sound Architecture)</i></b>: Supersedes OSS, "
 "supports more features and more hardware.</p>"
 msgstr ""
+"<b>录音方式：</b><p>选择用于录音的方式或系统。根据编译选项，您可以选择以下方"
+"法之一：</p>\n"
+"<p><b><i>OSS（Open Sound System，开放声音系统）</i></b>：最古老的 Linux 实"
+"现，仅支持单声道和立体声输入。自 Linux 内核 2.6 起已弃用，但仍广泛使用。</"
+"p>\n"
+"<p><b><i>ALSA（Advanced Linux Sound Architecture，高级 Linux 声音架构）</i></"
+"b>：取代 OSS，支持更多特性和更多硬件。</p>"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel1_5)
 #: plugins/record/RecordDlg.ui:1035
@@ -6778,6 +6820,8 @@ msgid ""
 "suitable for the chosen recording method. If your device is not listed here, "
 "you can enter a device name on your own or search through the filesystem.</p>"
 msgstr ""
+"<b>设备：</b><p>此列表显示了一些适用于所选录音方式的已知录音设备。如果您的设"
+"备未列在此处，您可以自行输入设备名称，或在文件系统中搜索。</p>"
 
 #. i18n: ectx: property (text), widget (QPushButton, btSourceSelect)
 #: plugins/record/RecordDlg.ui:1078
@@ -6789,7 +6833,7 @@ msgstr "选择(&T)..."
 #: plugins/record/RecordDlg.ui:1133
 #, kde-format
 msgid "0"
-msgstr ""
+msgstr "0"
 
 #. i18n: ectx: property (text), widget (Kwave::TreeWidgetWrapper, listDevices)
 #: plugins/record/RecordDlg.ui:1181
@@ -6814,20 +6858,20 @@ msgstr "级别："
 msgid ""
 "Maybe your system lacks support for the corresponding hardware or the "
 "hardware is not connected."
-msgstr ""
+msgstr "可能您的系统缺少对相应硬件的支持，或者该硬件未连接。"
 
 #: plugins/record/RecordPlugin.cpp:464
 #, kde-format
 msgid ""
 "The audio device seems to be occupied by another application. Retrying..."
-msgstr ""
+msgstr "音频设备似乎已被另一个应用程序占用。正在重试……"
 
 #: plugins/record/RecordPlugin.cpp:470
 #, kde-format
 msgid ""
 "Some unexpected error happened (%1). You may try an other recording method "
 "or recording device."
-msgstr ""
+msgstr "发生了一些意外错误（%1）。您可以尝试其他录音方式或录音设备。"
 
 #: plugins/record/RecordPlugin.cpp:485
 #, kde-format
@@ -6848,7 +6892,7 @@ msgstr "不支持 %1，使用 %2"
 #: plugins/record/RecordPlugin.cpp:585
 #, kde-format
 msgid "Recording with %1 channel(s) failed, using %2 channel(s)"
-msgstr ""
+msgstr "使用 %1 个声道录音失败，改用 %2 个声道"
 
 #: plugins/record/RecordPlugin.cpp:630
 #, kde-format
@@ -6863,7 +6907,7 @@ msgstr "%1 Hz 失败，使用 %2 Hz"
 #: plugins/record/RecordPlugin.cpp:693
 #, kde-format
 msgid "Compression '%1' not supported, using '%2'"
-msgstr ""
+msgstr "不支持压缩格式“%1”，改用“%2”"
 
 #: plugins/record/RecordPlugin.cpp:706
 #, kde-format
@@ -6935,7 +6979,7 @@ msgstr "正在将采样率从 %1 kHz 改为 %2 kHz..."
 #: plugins/saveblocks/SaveBlocksDialog.cpp:200
 #, kde-format
 msgid "Please choose where to save the files"
-msgstr ""
+msgstr "请选择要保存文件的位置"
 
 #. i18n: ectx: property (whatsThis), widget (KComboBox, cbPattern)
 #: plugins/saveblocks/SaveBlocksDialogBase.ui:37
@@ -6954,6 +6998,15 @@ msgid ""
 "the files that will be saved</li>\n"
 "</ul>"
 msgstr ""
+"<p>选择用于生成每个已保存块文件名的模式。目前支持以下占位符：</p>\n"
+"<ul>\n"
+"<li><tt><b>[%filename]</b></tt>文件名，不含路径</li>\n"
+"<li><tt><b>[</b>%<i>0</i></tt><i>N</i><tt><b>nr]</b></tt>文件索引，可选择带前"
+"导零（若前置 <tt>'0</tt>'），并可选择固定位数（<tt>N</tt>）</li>\n"
+"<li><tt><b>[%</b><i>0</i><i>N</i><b>count]</b></tt>将要保存的文件数量</li>\n"
+"<li><tt><b>[%</b><i>0</i><i>N</i><b>total]</b></tt>将要保存的文件中最高的索引"
+"值</li>\n"
+"</ul>"
 
 #. i18n: ectx: property (text), widget (QLabel, lblPattern)
 #: plugins/saveblocks/SaveBlocksDialogBase.ui:50
@@ -6978,6 +7031,10 @@ msgid ""
 "existing files</li>\n"
 "</ul>"
 msgstr ""
+"决定<b>文件编号</b>的方式：<ul>\n"
+"<li>从可找到的<b>最高索引值</b>之后继续编号，避免与已有文件冲突</li>\n"
+"<li>始终从<b>一</b>开始编号，可能与已存在的文件冲突</li>\n"
+"</ul>"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, cbNumbering)
 #: plugins/saveblocks/SaveBlocksDialogBase.ui:89
@@ -6989,31 +7046,31 @@ msgstr "在最高指数后继续"
 #: plugins/saveblocks/SaveBlocksDialogBase.ui:94
 #, kde-format
 msgid "Always start with 1, overwrite if necessary"
-msgstr ""
+msgstr "始终从 1 开始，必要时覆盖"
 
 #. i18n: ectx: property (text), widget (QLabel, lblExtension)
 #: plugins/saveblocks/SaveBlocksDialogBase.ui:102
 #, kde-format
 msgid "Extension:"
-msgstr ""
+msgstr "扩展名："
 
 #. i18n: ectx: property (whatsThis), widget (KComboBox, cbExtension)
 #: plugins/saveblocks/SaveBlocksDialogBase.ui:118
 #, kde-format
 msgid "Choose what encoding to save the blocks with."
-msgstr ""
+msgstr "选择保存区块时使用的编码。"
 
 #. i18n: ectx: property (whatsThis), widget (KUrlRequester, urlRequester)
 #: plugins/saveblocks/SaveBlocksDialogBase.ui:131
 #, kde-format
 msgid "Location to save the files"
-msgstr ""
+msgstr "保存文件的位置"
 
 #. i18n: ectx: property (placeholderText), widget (KUrlRequester, urlRequester)
 #: plugins/saveblocks/SaveBlocksDialogBase.ui:140
 #, kde-format
 msgid "Choose where to save the files"
-msgstr ""
+msgstr "选择要保存文件的位置"
 
 #. i18n: ectx: property (whatsThis), widget (QLabel, txtExample)
 #: plugins/saveblocks/SaveBlocksDialogBase.ui:154
@@ -7021,19 +7078,19 @@ msgstr ""
 msgid ""
 "Example of the first file name that will be saved, using the file name "
 "pattern, extension, and numbering"
-msgstr ""
+msgstr "使用文件名模式、扩展名和编号生成的第一个待保存文件名的示例"
 
 #. i18n: ectx: property (text), widget (QLabel, txtExample)
 #: plugins/saveblocks/SaveBlocksDialogBase.ui:157
 #, kde-format
 msgid "TextLabel"
-msgstr ""
+msgstr "TextLabel"
 
 #. i18n: ectx: property (text), widget (QLabel, lblExample)
 #: plugins/saveblocks/SaveBlocksDialogBase.ui:170
 #, kde-format
 msgid "Example file name:"
-msgstr ""
+msgstr "示例文件名："
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkSelectionOnly)
 #: plugins/saveblocks/SaveBlocksDialogBase.ui:189
@@ -7097,7 +7154,7 @@ msgstr "更新"
 #: plugins/sonagram/SonagramDlg.ui:38
 #, kde-format
 msgid "Automatically update the sonagram <br>if the signal data has changed"
-msgstr ""
+msgstr "信号数据发生变化时<br>自动更新声谱图"
 
 #. i18n: ectx: property (text), widget (QCheckBox, cbTrackChanges)
 #: plugins/sonagram/SonagramDlg.ui:41
@@ -7111,7 +7168,7 @@ msgstr "当修改时"
 msgid ""
 "Automatically update the sonagram if the selection<br>has been enlarged, "
 "reduced or moved"
-msgstr ""
+msgstr "当选区被扩大、缩小或移动时，<br>自动更新声谱图"
 
 #. i18n: ectx: property (text), widget (QCheckBox, cbFollowSelection)
 #: plugins/sonagram/SonagramDlg.ui:54
@@ -7145,6 +7202,8 @@ msgid ""
 "Choose windowing function here.<br>\n"
 "If the transformation should stay reversible, use the type \"None\"."
 msgstr ""
+"在此选择加窗函数。<br>\n"
+"若要保持变换可逆，请使用“None”类型。"
 
 #. i18n: ectx: property (toolTip), widget (KComboBox, pointbox)
 #. i18n: ectx: property (whatsThis), widget (KComboBox, pointbox)
@@ -7156,6 +7215,9 @@ msgid ""
 "if choosing big window sizes.<br>\n"
 "The computation will be much faster!"
 msgstr ""
+"<b>FFT 点数：</b><p></p>在选择较大的窗口尺寸时，<br>\n"
+"尽量选择含有小质因子的数值。<br>\n"
+"计算速度会快得多！"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, pointbox)
 #: plugins/sonagram/SonagramDlg.ui:186
@@ -7210,37 +7272,37 @@ msgstr "?:"
 #: plugins/sonagram/SonagramDlg.ui:284
 #, kde-format
 msgid "Display"
-msgstr ""
+msgstr "显示"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cbLocation)
 #: plugins/sonagram/SonagramDlg.ui:294
 #, kde-format
 msgid "show in separate window"
-msgstr ""
+msgstr "在独立窗口中显示"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cbLocation)
 #: plugins/sonagram/SonagramDlg.ui:299
 #, kde-format
 msgid "show below signal"
-msgstr ""
+msgstr "在信号下方显示"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cbColorMode)
 #: plugins/sonagram/SonagramDlg.ui:308
 #, kde-format
 msgid "use grayscale"
-msgstr ""
+msgstr "使用灰度"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cbColorMode)
 #: plugins/sonagram/SonagramDlg.ui:313
 #, kde-format
 msgid "use colors (RGB)"
-msgstr ""
+msgstr "使用彩色 (RGB)"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cbColorMode)
 #: plugins/sonagram/SonagramDlg.ui:318
 #, kde-format
 msgid "use colors (HSV)"
-msgstr ""
+msgstr "使用彩色 (HSV)"
 
 #: plugins/sonagram/SonagramPlugin.cpp:79
 #: plugins/sonagram/SonagramWindow.cpp:471
@@ -7251,7 +7313,7 @@ msgstr "声图"
 #: plugins/sonagram/SonagramPlugin.cpp:225
 #, kde-format
 msgid "Sonagram loaded from %1"
-msgstr ""
+msgstr "已从 %1 加载声谱图"
 
 #: plugins/sonagram/SonagramWindow.cpp:124
 #, kde-format
@@ -7261,7 +7323,7 @@ msgstr "声图(&S)"
 #: plugins/sonagram/SonagramWindow.cpp:130
 #, kde-format
 msgid "&Import from Bitmap..."
-msgstr ""
+msgstr "从位图导入(&I)..."
 
 #: plugins/sonagram/SonagramWindow.cpp:135
 #, kde-format
@@ -7311,7 +7373,7 @@ msgstr "保存声图"
 #: plugins/sonagram/SonagramWindow.cpp:272
 #, kde-format
 msgid "Load Sonagram"
-msgstr ""
+msgstr "加载声谱图"
 
 #: plugins/sonagram/SonagramWindow.cpp:470
 #, kde-format
@@ -7331,12 +7393,12 @@ msgstr "频率：%1 Hz"
 #: plugins/sonagram/SonagramWindow.cpp:516
 #, kde-format
 msgid "Amplitude: 0"
-msgstr ""
+msgstr "振幅：0"
 
 #: plugins/sonagram/SonagramWindow.cpp:518
 #, kde-format
 msgid "Amplitude: %1 dB"
-msgstr ""
+msgstr "振幅：%1 dB"
 
 #. i18n: ectx: property (windowTitle), widget (QDialog, StringEnterDlg)
 #: plugins/stringenter/StringEnterDlg.ui:21

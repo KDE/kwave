@@ -144,7 +144,7 @@ SPDX-FileCopyrightText: none
     <ul>
       <li>Fade in, fade out, or custom amplitude curve</li>
       <li xml:lang="ar">تلاشي داخلي أو تلاشي خارجي أو منحنى سعة مخصص</li>
-      <li xml:lang="ca">Esvaïment d'entrada, esvaïment de sortida o corba d'amplitud personalitzada</li>
+      <li xml:lang="ca">Fosa d'entrada, fosa de sortida o corba d'amplitud personalitzada</li>
       <li xml:lang="ca-valencia">Esvaïment d'entrada, esvaïment d'eixida o corba d'amplitud personalitzada</li>
       <li xml:lang="cs">Postupné zesilování, postupné zeslabování nebo vlastní křivka amplitudy</li>
       <li xml:lang="el">Ομαλή είσοδος, ομαλή έξοδος ή προσαρμοσμένη καμπύλη πλάτους</li>

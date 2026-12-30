@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-07 00:47+0000\n"
-"PO-Revision-Date: 2026-12-20 13:20+0300\n"
+"PO-Revision-Date: 2026-12-29 23:12+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -132,7 +132,7 @@ msgstr "Thomas Eschenbacher"
 #: kwave/main.cpp:48
 #, kde-format
 msgid "Project leader since 2000, core development"
-msgstr "2000 itibaren proje lideri, ana geliştirici"
+msgstr "2000’den beri proje önderi, çekirdek geliştirme"
 
 #: kwave/main.cpp:50
 #, kde-format
@@ -147,7 +147,7 @@ msgstr "Martin Wilz"
 #: kwave/main.cpp:54
 #, kde-format
 msgid "Creator of the project, development 1998-2000"
-msgstr "Bu projenin oluşturucusu, 1998–2000 yılları arasında geliştirilmesi"
+msgstr "Projenin yaratıcısı, 1998–2000 arasında geliştirme"
 
 #: kwave/main.cpp:56
 #, kde-format
@@ -162,7 +162,7 @@ msgstr "Ralf Waspe"
 #: kwave/main.cpp:59
 #, kde-format
 msgid "Creator of the Help/About dialog"
-msgstr "Yardım/hakkında penceresini oluşturan"
+msgstr "Yardım/Hakkında penceresinin oluşturucusu"
 
 #: kwave/main.cpp:63
 #, kde-format
@@ -172,7 +172,7 @@ msgstr "Caulier Gilles"
 #: kwave/main.cpp:64
 #, kde-format
 msgid "splashscreen, tests and bugfixes"
-msgstr "Açılış ekranı, sınamalar ve hata düzeltmeleri"
+msgstr "Karşılama ekranı, sınamalar ve hata düzeltmeleri"
 
 #: kwave/main.cpp:66
 #, kde-format
@@ -242,7 +242,7 @@ msgstr "Sven–Steffen Arndt"
 #: kwave/main.cpp:96
 #, kde-format
 msgid "Kwave homepage and German online help"
-msgstr "K Dalga anasayfası ve Almanca çevrim içi yardım"
+msgstr "K Dalga ana sayfası ve Almanca çevrim içi yardım"
 
 #: kwave/main.cpp:100
 #, kde-format
@@ -495,7 +495,7 @@ msgstr "Kaydet"
 #: kwave/menus.config:36
 msgctxt "menu: /File/Save/As..."
 msgid "As..."
-msgstr "Şöyle Olarak…"
+msgstr "Farklı Kaydet…"
 
 #: kwave/menus.config:38
 msgctxt "menu: /File/Save/Selection..."
@@ -615,7 +615,7 @@ msgstr "Bitişe"
 #: kwave/menus.config:85
 msgctxt "menu: /Edit/Selection/Expand to Labels"
 msgid "Expand to Labels"
-msgstr "Etiketleri Genişlet"
+msgstr "Etiketlere Genişlet"
 
 #: kwave/menus.config:86
 msgctxt "menu: /Edit/Selection/To Next Labels"
@@ -660,12 +660,12 @@ msgstr "Pano"
 #: kwave/menus.config:102
 msgctxt "menu: /Edit/Clipboard/Flush"
 msgid "Flush"
-msgstr "Temizle"
+msgstr "Boşalt"
 
 #: kwave/menus.config:105
 msgctxt "menu: /Edit/Clipboard/Insert At..."
 msgid "Insert At..."
-msgstr "Ekle…"
+msgstr "Şuraya Ekle…"
 
 #: kwave/menus.config:112
 msgctxt "menu: /Edit/File Properties..."
@@ -730,12 +730,12 @@ msgstr "Seçime Yakınlaştır"
 #: kwave/menus.config:128
 msgctxt "menu: /View/Zoom to Whole Signal"
 msgid "Zoom to Whole Signal"
-msgstr "Tüm Sinyale Ölçekle"
+msgstr "Tüm Sinyale Yakınlaştır"
 
 #: kwave/menus.config:129
 msgctxt "menu: /View/Zoom to 100%"
 msgid "Zoom to 100%"
-msgstr "%​​100’e Yakınlaştır"
+msgstr "%​100’e Yakınlaştır"
 
 #: kwave/menus.config:131
 msgctxt "menu: /Play"
@@ -840,7 +840,7 @@ msgstr "Ses Düzeyi"
 #: kwave/menus.config:164
 msgctxt "menu: /Fx/Normalize"
 msgid "Normalize"
-msgstr "Olağanlaştır"
+msgstr "Normalleştir"
 
 #: kwave/menus.config:165
 msgctxt "menu: /Fx/Fade In"
@@ -855,22 +855,22 @@ msgstr "Azalarak Çık"
 #: kwave/menus.config:171
 msgctxt "menu: /Fx/Amplify Free"
 msgid "Amplify Free"
-msgstr "Yükseltici Olmadan"
+msgstr "Serbest Yükselt"
 
 #: kwave/menus.config:176
 msgctxt "menu: /Fx/Fade Intro"
 msgid "Fade Intro"
-msgstr "Artan Giriş"
+msgstr "Duraklayıp Artarak Gir"
 
 #: kwave/menus.config:177
 msgctxt "menu: /Fx/Fade Leadout"
 msgid "Fade Leadout"
-msgstr "Artan Kapanış"
+msgstr "Azalarak Çıkıp Durakla"
 
 #: kwave/menus.config:180
 msgctxt "menu: /Fx/Low Pass"
 msgid "Low Pass"
-msgstr "Azalarak Geç"
+msgstr "Alçak Geçiren"
 
 #: kwave/menus.config:181
 msgctxt "menu: /Fx/Notch Filter"
@@ -880,12 +880,12 @@ msgstr "Çentik Süzgeci"
 #: kwave/menus.config:182
 msgctxt "menu: /Fx/Band Pass"
 msgid "Band Pass"
-msgstr "Bant Geçişi"
+msgstr "Bant Geçiren"
 
 #: kwave/menus.config:187
 msgctxt "menu: /Fx/Pitch Shift"
 msgid "Pitch Shift"
-msgstr "Atım Kaydırma"
+msgstr "Perde Kaydırma"
 
 #: kwave/menus.config:189
 msgctxt "menu: /Fx/Reverse"
@@ -940,7 +940,7 @@ msgstr "Alt Pencereleri Döşe"
 #: kwave/menus.config:232
 msgctxt "menu: /Window/Arrange Sub Windows Vertically"
 msgid "Arrange Sub Windows Vertically"
-msgstr "Alt Pencereleri Yatay Olarak Düzenle"
+msgstr "Alt Pencereleri Dikey Olarak Düzenle"
 
 #: kwave/menus.config:237
 msgctxt "menu: /Settings"
@@ -955,7 +955,7 @@ msgstr "Ayrı Pencereler (SDI)"
 #: kwave/menus.config:238
 msgctxt "menu: /Settings/Show Files in..."
 msgid "Show Files in..."
-msgstr "Dosyaları Göster…"
+msgstr "Dosyaları Şurada Göster…"
 
 #: kwave/menus.config:239
 msgctxt "menu: /Settings/Show Files in.../Same Window (MDI)"
@@ -970,7 +970,7 @@ msgstr "Sekmeler"
 #: kwave/menus.config:242
 msgctxt "menu: /Settings/Playback"
 msgid "Playback"
-msgstr "Çal"
+msgstr "Çalma"
 
 #: kwave/menus.config:244
 msgctxt "menu: /Settings/Record"
@@ -1099,7 +1099,7 @@ msgstr "Var olan bir dosyayı aç"
 #: kwave/TopWidget.cpp:345
 #, kde-format
 msgid "Save the current file"
-msgstr "Şu anki dosyayı kaydet"
+msgstr "Geçerli dosyayı kaydet"
 
 #: kwave/TopWidget.cpp:350
 #, kde-format
@@ -1109,7 +1109,7 @@ msgstr "Geçerli dosyayı farklı bir adla veya biçimle kaydet…"
 #: kwave/TopWidget.cpp:355
 #, kde-format
 msgid "Close the current file"
-msgstr "Mevcut dosyayı kapat"
+msgstr "Geçerli dosyayı kapat"
 
 #: kwave/TopWidget.cpp:366
 #, kde-format
@@ -1149,7 +1149,7 @@ msgstr "Seçimi sil"
 #: kwave/TopWidget.cpp:763
 #, kde-format
 msgid "Reset the toolbar to default settings?"
-msgstr "Araç çubuğunu öntanımlı ayara sıfırlansın mı?"
+msgstr "Araç çubuğu varsayılan ayarlara sıfırlansın mı?"
 
 #: kwave/TopWidget.cpp:791
 #, kde-format
@@ -1214,7 +1214,7 @@ msgstr "Aç"
 #, kde-format
 msgctxt "Length, as in total duration of loaded song"
 msgid "Length: %1 (%2 samples)"
-msgstr "Uzunluk: %1 (%2 örnek)"
+msgstr "Uzunluk: %1 (%2 örneklem)"
 
 #: kwave/TopWidget.cpp:1179
 #, kde-format
@@ -1227,7 +1227,7 @@ msgctxt ""
 "%1=first sample, %2=last sample, %3=number of samples, example: 'Selected: "
 "2000...3000 (1000 samples)'"
 msgid "Selected: %1...%2 (%3 samples)"
-msgstr "Seçili: %1… %2 (%3 örnek)"
+msgstr "Seçili: %1…%2 (%3 örneklem)"
 
 #: kwave/TopWidget.cpp:1236
 #, kde-format
@@ -1235,7 +1235,7 @@ msgctxt ""
 "%1=start time, %2=end time, %3=time span, example: 'Selected: 02:00...05:00 "
 "(3 min)'"
 msgid "Selected: %1...%2 (%3)"
-msgstr "Seçili: %1… %2 (%3)"
+msgstr "Seçili: %1…%2 (%3)"
 
 #: kwave/TopWidget.cpp:1255
 #, kde-format
@@ -1311,7 +1311,7 @@ msgstr "№%1"
 #: kwave/ZoomToolBar.cpp:64 kwave/ZoomToolBar.cpp:65
 #, kde-format
 msgid "Zoom to selection"
-msgstr "Seçime odaklan"
+msgstr "Seçime yakınlaştır"
 
 #: kwave/ZoomToolBar.cpp:78 kwave/ZoomToolBar.cpp:79
 #, kde-format
@@ -1321,7 +1321,7 @@ msgstr "%​100’e yakınlaştır"
 #: kwave/ZoomToolBar.cpp:84 kwave/ZoomToolBar.cpp:85
 #, kde-format
 msgid "Zoom to all"
-msgstr "Tümünü yakınlaştır"
+msgstr "Tümüne yakınlaştır"
 
 #: kwave/ZoomToolBar.cpp:90
 #, kde-format
@@ -1348,7 +1348,7 @@ msgstr "%1 dk"
 #: libgui/CurveWidget.cpp:85
 #, kde-format
 msgid "Interpolation"
-msgstr "Ara değeri bulma"
+msgstr "Ara Değerleme"
 
 #: libgui/CurveWidget.cpp:90
 #, kde-format
@@ -1389,33 +1389,33 @@ msgstr "Sığdır"
 #: libgui/CurveWidget.cpp:111
 #, kde-format
 msgid "Presets"
-msgstr "Ayarlar"
+msgstr "Hazır Ayarlar"
 
 #: libgui/CurveWidget.cpp:120
 #, kde-format
 msgid "Save Preset"
-msgstr "Önayarı Kaydet"
+msgstr "Hazır Ayarı Kaydet"
 
 #: libgui/CurveWidget.cpp:125
 #, kde-format
 msgid "Currently Selected Point"
-msgstr "Şimdi Seçili Olan Nokta"
+msgstr "Şu Anda Seçili Nokta"
 
 #: libgui/CurveWidget.cpp:129
 #, kde-format
 msgid "Every Second Point"
-msgstr "Her Saniye Noktası"
+msgstr "Her İkinci Nokta"
 
 #: libgui/CurveWidget.cpp:205
 #, kde-format
 msgctxt "Filter description for Kwave curve presets, for use in a FileDialog"
 msgid "Kwave curve preset (*.curve)"
-msgstr "K Dalga eğri önayarı (*.curve)"
+msgstr "K Dalga eğri hazır ayarı (*.curve)"
 
 #: libgui/CurveWidget.cpp:208
 #, kde-format
 msgid "Save Curve Preset"
-msgstr "Eğri Önayarlarını Kaydet"
+msgstr "Eğri Hazır Ayarlarını Kaydet"
 
 #: libgui/FilterPlugin.cpp:238
 #, kde-format
@@ -1498,7 +1498,7 @@ msgstr ""
 "<b>Etiket Konumu:</b><br>\n"
 "Buradan etiketin konumunu zamana göre, tüm dosyanın yüzdeliğine göre veya "
 "kesin örneklem konumuna ayarlayabilirsiniz. Bununla birlikte içsel olarak K "
-"Dalga her zaman örnekler içindeki konumunu kullanacaktır."
+"Dalga her zaman örneklem içindeki konumunu kullanacaktır."
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel1_2)
 #: libgui/LabelPropertiesWidgetBase.ui:51
@@ -1538,7 +1538,7 @@ msgstr "İndeks:"
 #: libgui/LabelPropertiesWidgetBase.ui:95
 #, kde-format
 msgid "index of the label"
-msgstr "Etiketlerin indeksi"
+msgstr "etiketin indeksi"
 
 #. i18n: ectx: property (whatsThis), widget (QLineEdit, lblIndex)
 #: libgui/LabelPropertiesWidgetBase.ui:99
@@ -1558,12 +1558,12 @@ msgstr ""
 #: libgui/SelectionBorderItem.cpp:60
 #, kde-format
 msgid "Selection, left border"
-msgstr "Sol kenarlık seçimi"
+msgstr "Seçim, sol kenar"
 
 #: libgui/SelectionBorderItem.cpp:63
 #, kde-format
 msgid "Selection, right border"
-msgstr "Sağ kenarlık seçimi"
+msgstr "Seçim, sağ kenar"
 
 #: libgui/SelectionItem.cpp:82 libgui/SignalView.cpp:592
 #, kde-format
@@ -1588,13 +1588,13 @@ msgstr "Uzunluk"
 #: libgui/SelectTimeWidgetBase.ui:38
 #, kde-format
 msgid "select by number of samples"
-msgstr "Örneklerin sayısına göre seç"
+msgstr "Örneklemlerin sayısına göre seç"
 
 #. i18n: ectx: property (text), widget (QRadioButton, rbSamples)
 #: libgui/SelectTimeWidgetBase.ui:41
 #, kde-format
 msgid "&Samples"
-msgstr "&Örnekler"
+msgstr "Ö&rneklem"
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, rbTime)
 #: libgui/SelectTimeWidgetBase.ui:54
@@ -1714,12 +1714,12 @@ msgstr "&Etiketlere Genişlet"
 #: libgui/SignalWidget.cpp:268
 #, kde-format
 msgid "To Next Labels"
-msgstr "Sonraki Etiket"
+msgstr "Sonraki Etiketlere"
 
 #: libgui/SignalWidget.cpp:278
 #, kde-format
 msgid "To Previous Labels"
-msgstr "Önceki Etiket"
+msgstr "Önceki Etiketlere"
 
 #: libkwave/CodecManager.cpp:196
 #, kde-format
@@ -1782,7 +1782,7 @@ msgstr "G726"
 
 #: libkwave/Compression.cpp:156
 msgid "DVI Audio / IMA"
-msgstr "DVI Ses / IMA"
+msgstr "DVI Audio / IMA"
 
 #: libkwave/Compression.cpp:160
 msgid "FS1016"
@@ -1798,7 +1798,7 @@ msgstr "MPEG Katman I"
 
 #: libkwave/Compression.cpp:175
 msgid "MPEG Layer II"
-msgstr "MPEG katman II"
+msgstr "MPEG Katman II"
 
 #: libkwave/Compression.cpp:179
 msgid "MPEG Layer III"
@@ -1844,10 +1844,9 @@ msgid ""
 "each sentence with a period. Do not include newline\n"
 "characters!"
 msgstr ""
-"Dosya hakkında veya dosyanın konusu hakkında genel\n"
-"yorumlar sağlar. Eğer yorum bir kaç tümceden oluşuyorsa\n"
-"her tümceyi noktayla sonlandırın. Yeni satır karakterini\n"
-"kullanmayın!"
+"Dosya veya dosyanın konusu hakkında genel yorumlar sağlar.\n"
+"Yorum birkaç tümce uzunluğundaysa her tümceyi noktayla\n"
+"bitirin. Yeni satır karakterleri eklemeyin!"
 
 #: libkwave/FileInfo.cpp:50
 msgid "Archival location"
@@ -1855,7 +1854,7 @@ msgstr "Arşiv konumu"
 
 #: libkwave/FileInfo.cpp:51
 msgid "Indicates where the subject of the file is archived."
-msgstr "Dosyanın arşivlendiği yeri belirtir."
+msgstr "Dosyanın konusunun nerede arşivlendiğini belirtir."
 
 #: libkwave/FileInfo.cpp:54
 msgid "Author"
@@ -1867,17 +1866,16 @@ msgid ""
 "subject of the file.\n"
 "Example: 'van Beethoven, Ludwig'"
 msgstr ""
-"Konu olan özgün dosyanın yazarını\n"
-"tanımlar.\n"
+"Dosyanın özgün konusunun yazarının adını tanımlar.\n"
 "Örnek: “van Beethoven, Ludwig”"
 
 #: libkwave/FileInfo.cpp:60
 msgid "Lower Bitrate"
-msgstr "Daha Düşük Bit Hızı"
+msgstr "Alt Bit Hızı"
 
 #: libkwave/FileInfo.cpp:61
 msgid "Specifies the lower limit in a VBR bitstream."
-msgstr "VBR bit akışımın içindeki düşük limiti belirtir."
+msgstr "Bir VBR bit akışındaki alt sınırı belirtir."
 
 #: libkwave/FileInfo.cpp:64
 msgid "Bitrate Mode"
@@ -1885,7 +1883,7 @@ msgstr "Bit Hızı Kipi"
 
 #: libkwave/FileInfo.cpp:65
 msgid "Bitrate Mode (ABR, VBR, CBR, etc...)"
-msgstr "Bit Hızı Kipi (ABR, VBR, CBR, vb…)"
+msgstr "Bit Hızı Kipi (ABR, VBR, CBR vb.)"
 
 #: libkwave/FileInfo.cpp:68
 msgid "Bitrate"
@@ -1893,23 +1891,23 @@ msgstr "Bit Hızı"
 
 #: libkwave/FileInfo.cpp:70
 msgid "Nominal bitrate of the audio stream in bits per second"
-msgstr "Saniye başına bitlerin içindeki ses akışının yalın bit hızı"
+msgstr "Ses akışının saniyedeki bit türünden nominal bit hızı"
 
 #: libkwave/FileInfo.cpp:73
 msgid "Upper Bitrate"
-msgstr "Yüksek Bit Hızı"
+msgstr "Üst Bit Hızı"
 
 #: libkwave/FileInfo.cpp:74
 msgid "Specifies the upper limit in a VBR bitstream."
-msgstr "VBR bit akışı içindeki üst limiti belirtir."
+msgstr "Bir VBR bit akışındaki üst sınırı belirtir."
 
 #: libkwave/FileInfo.cpp:77
 msgid "Bits per Sample"
-msgstr "Örnek Başına Bit"
+msgstr "Örneklem Başına Bit"
 
 #: libkwave/FileInfo.cpp:78
 msgid "Specifies the number of bits per sample."
-msgstr "Örnek başına bit sayısı."
+msgstr "Örneklem başına bit sayısını belirtir."
 
 #: libkwave/FileInfo.cpp:81
 msgid "CD"
@@ -1917,7 +1915,7 @@ msgstr "CD"
 
 #: libkwave/FileInfo.cpp:83
 msgid "Number of the CD, if the source is an album of more CDROMs"
-msgstr "Kaynak albüm birden daha çok CD’den oluşuyorsa CD numarası"
+msgstr "Kaynak, birden çok CD’den oluşan bir albümse CD’nin numarası"
 
 #: libkwave/FileInfo.cpp:86
 msgid "CDS"
@@ -1925,19 +1923,19 @@ msgstr "CDS"
 
 #: libkwave/FileInfo.cpp:88
 msgid "Number of CDs, if the source is an album of more CDROMs"
-msgstr "Kaynak albüm birden daha çok CD’den oluşuyorsa CD’lerin numarası"
+msgstr "Kaynak, birden çok CD’den oluşan bir albümse CD sayısı"
 
 #: libkwave/FileInfo.cpp:91
 msgid "Commissioned"
-msgstr "Yetkili"
+msgstr "Siparişi Veren"
 
 #: libkwave/FileInfo.cpp:92
 msgid ""
 "Lists the name of the person or organization\n"
 "that commissioned the subject of the file."
 msgstr ""
-"Dosyanın konusunu ortaya süren kişinin veya\n"
-"organizasyonun adını listeler."
+"Dosyanın konusunu sipariş eden kişinin veya\n"
+"kuruluşun adını listeler."
 
 #: libkwave/FileInfo.cpp:96
 msgid "Comments"
@@ -1954,8 +1952,8 @@ msgid ""
 "Sets a mode for compressing the audio\n"
 "data to reduce disk space."
 msgstr ""
-"Kullanılan disk alanını azaltmak için\n"
-"bir ses sıkıştırma kipi ayarlar."
+"Disk alanını azaltmak için ses verilerini\n"
+"sıkıştırma kipini ayarlar."
 
 #: libkwave/FileInfo.cpp:109
 msgid "Contact"
@@ -1967,9 +1965,9 @@ msgid ""
 "the track. This could be a URL, an email address, the\n"
 "physical address of the producing label."
 msgstr ""
-"Kayıt için oluşturucuların veya dağıtıcıların bağlantı\n"
-"bilgileri. Ürün etiketi için bir URL, bir e-posta adresi veya\n"
-"firmanın fiziksel bir adresi olabilir."
+"Parçanın yaratıcılarının veya dağıtımcılarının iletişim\n"
+"bilgileri. Bu; bir URL, bir e-posta adresi veya yapımcı\n"
+"plak şirketinin fiziksel adresi olabilir."
 
 #: libkwave/FileInfo.cpp:115
 msgid "Copyright"
@@ -1982,10 +1980,9 @@ msgid ""
 "by a space.\n"
 "Example: 'Copyright Linux community 2002'"
 msgstr ""
-"Dosya için telif hakkı bilgisinin kaydı. Eğer birden çok telif\n"
-"hakkı varsa bunlar noktalı virgül ve bunu takip eden boşluk\n"
-"ile ayrılırlar.\n"
-"Örnek: “© Linux Topluluğu 2002”"
+"Dosyanın telif hakkı bilgisini kaydeder. Birden çok telif hakkı\n"
+"varsa onları, ardından bir boşluk gelen bir noktalı virgülle\n"
+"ayırın. Örnek: “Telif hakkı Linux topluluğu 2002”"
 
 #: libkwave/FileInfo.cpp:123
 msgid "Copyrighted"
@@ -1993,7 +1990,7 @@ msgstr "Telif Hakkı"
 
 #: libkwave/FileInfo.cpp:124
 msgid "Indicates whether the file is protected by copyright or not."
-msgstr "Dosyanın telif hakkı ile korunup korunmadığını belirtir."
+msgstr "Dosyanın telif hakkıyla korunup korunmadığını belirtir."
 
 #: libkwave/FileInfo.cpp:128
 msgid "Date"
@@ -2004,8 +2001,8 @@ msgid ""
 "Specifies the date the subject of the file was created.\n"
 "Example: '2001-12-24'"
 msgstr ""
-"Dosyanın oluşturulma tarihi.\n"
-"Örnek: “2001-12-24”"
+"Dosyanın konusunun oluşturulduğu tarihi belirtir. Örnek:\n"
+"“2001-12-24”"
 
 #: libkwave/FileInfo.cpp:133
 msgid "Engineer"
@@ -2017,17 +2014,17 @@ msgid ""
 "If there are multiple engineers, separate the names by\n"
 "a semicolon and a blank."
 msgstr ""
-"Dosya üzerinde çalışan mühendisin adını gösterir.\n"
-"Eğer birden çok mühendis çalışmış ise adları noktalı virgül\n"
-"ve boşluk ile ayrılır."
+"Dosya üzerinde çalışan mühendisin adını gösterir. Birden\n"
+"çok mühendis varsa adları bir noktalı virgül ve bir\n"
+"boşlukla ayırın."
 
 #: libkwave/FileInfo.cpp:139
 msgid "Estimated Length"
-msgstr "Tahmini Uzunluk"
+msgstr "Tahminî Uzunluk"
 
 #: libkwave/FileInfo.cpp:140
 msgid "Estimated length of the file in samples"
-msgstr "Örnekler içindeki dosyanın tahmini uzunluğu"
+msgstr "Dosyanın örneklem türünden tahminî uzunluğu"
 
 #: libkwave/FileInfo.cpp:143
 msgid "Filename"
@@ -2054,8 +2051,8 @@ msgid ""
 "Describes the genre or style of the original work.\n"
 "Examples: 'classic', 'pop'"
 msgstr ""
-"Özgün çalışmanın türünü veya stilini tanımlar.\n"
-"Örnekler: “klasik”, “pop”"
+"Özgün yapıtın türünü veya biçemini açıklar. Örnekler:\n"
+"“klasik”, “pop”"
 
 #: libkwave/FileInfo.cpp:156
 msgid "ID3 Tags"
@@ -2090,8 +2087,8 @@ msgid ""
 "Provides a list of keywords that refer to the\n"
 "file or subject of the file."
 msgstr ""
-"Dosyaya ya da dosyanın başlığına başvuran\n"
-"sözcüklerin listesini getirir."
+"Dosyaya veya dosyanın konusuna gönderme yapan\n"
+"anahtar sözcüklerin bir listesini sağlar."
 
 #: libkwave/FileInfo.cpp:171
 msgid "Labels"
@@ -2103,7 +2100,7 @@ msgstr "İşaretçilerin/etiketlerin listesi."
 
 #: libkwave/FileInfo.cpp:176
 msgid "Length of the file in samples."
-msgstr "Örneklerdeki dosyanın uzunluğu."
+msgstr "Örneklemlerdeki dosyanın uzunluğu."
 
 #: libkwave/FileInfo.cpp:179
 msgid "License"
@@ -2127,7 +2124,7 @@ msgstr ""
 
 #: libkwave/FileInfo.cpp:188
 msgid "Medium"
-msgstr "Orta"
+msgstr "Ortam"
 
 #: libkwave/FileInfo.cpp:189
 msgid ""
@@ -2135,13 +2132,12 @@ msgid ""
 "where it was first recorded.\n"
 "Example: 'orchestra'"
 msgstr ""
-"Özgün konu olan dosyanın ilk olarak\n"
-"kaydedildiği yeri tanımlar.\n"
-"Örnek: “orkestra”"
+"Dosyanın özgün konusunun ilk olarak nerede\n"
+"kaydedildiğini açıklar. Örnek: “orkestra”"
 
 #: libkwave/FileInfo.cpp:194
 msgid "Mime Type"
-msgstr "Mime Türü"
+msgstr "MIME Türü"
 
 #: libkwave/FileInfo.cpp:195
 msgid "Mime type of the file format"
@@ -2153,7 +2149,7 @@ msgstr "Vurgu"
 
 #: libkwave/FileInfo.cpp:199
 msgid "Audio emphasis mode"
-msgstr "Ses vurgu modu"
+msgstr "Ses vurgu kipi"
 
 #: libkwave/FileInfo.cpp:202
 msgid "Layer"
@@ -2161,11 +2157,11 @@ msgstr "Katman"
 
 #: libkwave/FileInfo.cpp:203
 msgid "MPEG Layer, I, II or III"
-msgstr "MPEG katmanı,  I, II or III"
+msgstr "MPEG katmanı: I, II veya III"
 
 #: libkwave/FileInfo.cpp:206
 msgid "Mode Extension"
-msgstr "Mod Uzantısı"
+msgstr "Kip Uzantısı"
 
 #: libkwave/FileInfo.cpp:207
 msgid "MPEG Mode Extension (only if Joint Stereo)"
@@ -2177,7 +2173,7 @@ msgstr "Sürüm"
 
 #: libkwave/FileInfo.cpp:211
 msgid "MPEG Version, 1, 2 or 2.5"
-msgstr "MPEG sürümü, 1, 2 or 2.5"
+msgstr "MPEG sürümü, 1, 2 veya 2.5"
 
 #: libkwave/FileInfo.cpp:214
 msgid "Name"
@@ -2188,8 +2184,8 @@ msgid ""
 "Stores the title of the subject of the file.\n"
 "Example: \"Symphony No.6, Op.68 'Pastoral'\""
 msgstr ""
-"Dosyanın konusunun başlığını depolar.\n"
-"Örnek: “Symphony No. 6, Op. 68 ‘Pastoral’”"
+"Dosyanın konusunun başlığını depolar. Örnek:\n"
+"“Symphony No.6, Op.68 ‘Pastoral’”"
 
 #: libkwave/FileInfo.cpp:219
 msgid "Opus Frame Length"
@@ -2199,8 +2195,8 @@ msgstr "Opus Çerçeve Uzunluğu"
 msgid ""
 "Opus Frame Length in ms (supported values are 2.5, 5, 10, 20, 40, or 60 ms)"
 msgstr ""
-"Milisaniye türünden Opus Çerçeve Uzunluğu (Desteklenen değerler 2.5, 5, 10, "
-"20, 40, or 60 ms)"
+"Milisaniye türünden Opus çerçeve uzunluğu (desteklenen değerler: 2,5, 5, 10, "
+"20, 40 veya 60 ms)"
 
 #: libkwave/FileInfo.cpp:224
 msgid "Organization"
@@ -2211,8 +2207,8 @@ msgid ""
 "Name of the organization producing the track\n"
 "(i.e. the 'record label')"
 msgstr ""
-"Kaydı oluşturan organizasyonun adı\n"
-"(örneğin: “plak şirketi”)"
+"Parçayı üreten kuruluşun adı (örn. “plak\n"
+"şirketi”)"
 
 #: libkwave/FileInfo.cpp:229
 msgid "Original"
@@ -2220,7 +2216,7 @@ msgstr "Özgün"
 
 #: libkwave/FileInfo.cpp:230
 msgid "Indicates whether the file is an original or a copy"
-msgstr "Dosyanın özgün ya da kopya olup olmadığını belirtir"
+msgstr "Dosyanın özgün mü yoksa bir kopya mı olduğunu belirtir"
 
 #: libkwave/FileInfo.cpp:233
 msgid "Performer"
@@ -2232,17 +2228,17 @@ msgid ""
 "music this would be the conductor, orchestra, soloists.\n"
 "In an audio book it would be the actor who did the reading."
 msgstr ""
-"İşi icra eden sanatçı(lar). Klasik müzikte bu\n"
-"orkestraşefi, orkestra, solist olabilir.\n"
-"Sesli kitapta bu okumayı yapan aktör olabilir."
+"Yapıtı seslendiren sanatçı(lar). Klasik müzikte bu; orkestra\n"
+"şefi, orkestra ve solistler olur. Bir sesli kitapta ise kitabı\n"
+"seslendiren oyuncu olur."
 
 #: libkwave/FileInfo.cpp:239
 msgid "Private"
-msgstr "Gizli"
+msgstr "Özel"
 
 #: libkwave/FileInfo.cpp:240
 msgid "Indicates whether the subject is private"
-msgstr "Konunun gizli olup olmadığını belirtir"
+msgstr "Konunun özel olup olmadığını belirtir"
 
 #: libkwave/FileInfo.cpp:243
 msgid "Product"
@@ -2254,21 +2250,21 @@ msgid ""
 "file was originally intended for.\n"
 "Example: 'Linux audio collection'"
 msgstr ""
-"Dosyanın aslında ne için olduğunu\n"
-"başlığında veya adında belirtir.\n"
-"Örnek: “Linux ses koleksiyonu”"
+"Dosyanın aslında ne için tasarlandığını\n"
+"adıyla veya başlığıyla belirtir. Örnek:\n"
+"“Linux ses koleksiyonu”"
 
 #: libkwave/FileInfo.cpp:249
 msgid "Sample Format"
-msgstr "Örnek Biçimi"
+msgstr "Örneklem Biçimi"
 
 #: libkwave/FileInfo.cpp:250
 msgid ""
 "Format used for storing the digitized audio samples.\n"
 "Example: '32-bit IEEE floating-point'"
 msgstr ""
-"Saklanan sayısallaştırmış ses örnekleri için kullanılacak biçim.\n"
-"Örnek: “32 bit IEEE Kayan Noktalı”"
+"Sayısallaştırılmış ses örneklemlerini depolamak için\n"
+"kullanılan biçim. Örnek: “32 bit IEEE kayan noktalı”"
 
 #: libkwave/FileInfo.cpp:254
 msgid "Sample Rate"
@@ -2288,9 +2284,9 @@ msgid ""
 "used to create the file.\n"
 "Example: 'Kwave v0.6.4-1'"
 msgstr ""
-"Dosyayı oluşturulurken kullanılan yazılım\n"
-"paketinin adını tanımlar.\n"
-"Örnek: “K Dalga v0.6.4-1”"
+"Dosyayı oluşturmak için kullanılan yazılım\n"
+"paketinin adını tanımlar. Örnek: “Kwave\n"
+"v0.6.4-1”"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab_source)
 #. i18n: ectx: property (title), widget (QGroupBox, grpSource)
@@ -2306,9 +2302,9 @@ msgid ""
 "who supplied the original subject of the file.\n"
 "Example: 'Chaotic Sound Research'"
 msgstr ""
-"Doyanın özgün konusunu sağlayan kişi veya\n"
-"organizasyonun adını tanımlar.\n"
-"Örnek: “Kaotik Ses Araştırması”"
+"Dosyanın özgün konusunu sağlayan kişinin veya\n"
+"kuruluşun adını tanımlar. Örnek: “Chaotic Sound\n"
+"Research”"
 
 #: libkwave/FileInfo.cpp:270
 msgid "Source form"
@@ -2320,9 +2316,8 @@ msgid ""
 "the material that was digitized.\n"
 "Examples: 'Record/Vinyl/90RPM', 'Audio DAT', 'tape/CrO2/60min'"
 msgstr ""
-"Sayısallaştırılmış materyalin özgün\n"
-" halini tanımlar.\n"
-"Örnekler: “Plak/Vinyl/90 RPM”, “DAT Sesi”, “Kaset/CrO2/60dk”"
+"Sayısallaştırılan gerecin özgün biçimini tanımlar. Örnekler:\n"
+"“Plak/Vinil/90RPM”, “Ses DAT’ı”, “kaset/CrO2/60dk”"
 
 #: libkwave/FileInfo.cpp:277
 msgid "Subject"
@@ -2333,8 +2328,8 @@ msgid ""
 "Describes the subject of the file.\n"
 "Example: 'Bird voices at early morning'"
 msgstr ""
-"Dosyanın konusunu tanımlar.\n"
-"Örnek: “Seher vakti kuş sesleri”"
+"Dosyanın konusunu açıklar. Örnek: “Sabahın\n"
+"erken saatlerinde kuş sesleri”"
 
 #: libkwave/FileInfo.cpp:282
 msgid "Technician"
@@ -2345,24 +2340,24 @@ msgid ""
 "Identifies the technician who digitized the subject file.\n"
 "Example: 'Torvalds, Linus'"
 msgstr ""
-"Konu olan dosyayı sayısallaştıran kişinin kimliği.\n"
-"Örnek: “Torvalds, Linus”"
+"Konu dosyasını sayısallaştıran teknisyeni tanımlar. Örnek:\n"
+"“Torvalds, Linus”"
 
 #: libkwave/FileInfo.cpp:288
 msgid "Track"
-msgstr "Kayıt"
+msgstr "Parça"
 
 #: libkwave/FileInfo.cpp:289
 msgid "Track of the CD if the source was a CDROM."
-msgstr "Kaynak CD-ROM ise CD’deki kayıt."
+msgstr "Kaynak bir CD-ROM ise CD’deki parça."
 
 #: libkwave/FileInfo.cpp:292
 msgid "Tracks"
-msgstr "Kayıtlar"
+msgstr "Parçalar"
 
 #: libkwave/FileInfo.cpp:293
 msgid "Number of tracks of the CD if the source was a CDROM."
-msgstr "Kaynak CD-ROM ise CD’deki kayıtların sayısı."
+msgstr "Kaynak bir CD-ROM ise CD’deki parça sayısı."
 
 #: libkwave/FileInfo.cpp:296
 msgid "Channels"
@@ -2370,7 +2365,7 @@ msgstr "Kanallar"
 
 #: libkwave/FileInfo.cpp:297
 msgid "Specifies the number of channels of the signal."
-msgstr "Sinyaldeki kanal sayısını belirtir."
+msgstr "Sinyalin kanal sayısını belirtir."
 
 #. i18n: ectx: property (text), widget (QLabel, lblCompressionBaseQuality)
 #: libkwave/FileInfo.cpp:300 plugins/fileinfo/CompressionWidgetBase.ui:236
@@ -2380,7 +2375,7 @@ msgstr "Temel Kalite"
 
 #: libkwave/FileInfo.cpp:301
 msgid "Base quality of the compression in VBR mode"
-msgstr "VBR modunda sıkıştırmanın temel kalitesi"
+msgstr "VBR kipinde sıkıştırmanın temel kalitesi"
 
 #: libkwave/FileInfo.cpp:305
 msgid ""
@@ -2388,9 +2383,9 @@ msgid ""
 "of the same track title in a single collection.\n"
 "(e.g. remix info)"
 msgstr ""
-"Tek bir kolleksiyondaki aynı kayıt adına sahip birden\n"
-"çok farklılaştırılmış sürümünü ayırt etmek için kullanılır.\n"
-"(örneğin, remix bilgisi)"
+"Tek bir koleksiyondaki aynı parça başlığının birden\n"
+"çok sürümünü ayırt etmek için kullanılabilir\n"
+"(örneğin remiks bilgisi)"
 
 #: libkwave/FileProgress.cpp:92
 #, kde-format
@@ -2414,7 +2409,7 @@ msgstr "Örneklem hızı: "
 #, kde-format
 msgctxt "file progress dialog, %1=number of samples per second"
 msgid "%1 Samples per second"
-msgstr "saniyede %1 örnekler"
+msgstr "Saniyede %1 örneklem"
 
 #: libkwave/FileProgress.cpp:114
 #, kde-format
@@ -2426,7 +2421,7 @@ msgstr "Çözünürlük:"
 #, kde-format
 msgctxt "file progress dialog, %1=number of bits per sample (8, 16, 24...)"
 msgid "%1 Bits per sample"
-msgstr "Örnek başına düşen %1 bit sayısı"
+msgstr "Örneklem başına %1 bit"
 
 #: libkwave/FileProgress.cpp:122
 #, kde-format
@@ -2444,7 +2439,7 @@ msgstr "1 (tek kanallı)"
 #, kde-format
 msgctxt "number of tracks"
 msgid "2 (stereo)"
-msgstr "2 (stereo)"
+msgstr "2 (çift kanallı)"
 
 #: libkwave/FileProgress.cpp:131
 #, kde-format
@@ -2481,7 +2476,7 @@ msgstr "(%​%1) %2"
 #, kde-format
 msgctxt "file progress dialog, %1=a number of samples"
 msgid "%1 samples"
-msgstr "%1 Örnekler"
+msgstr "%1 örneklem"
 
 #: libkwave/Functions.cpp:94
 msgid "Sinus"
@@ -2577,7 +2572,7 @@ msgstr "Rap"
 
 #: libkwave/GenreType.cpp:114
 msgid "Reggae"
-msgstr "Reggi"
+msgstr "Reggae"
 
 #: libkwave/GenreType.cpp:115
 msgid "Rock"
@@ -2645,7 +2640,7 @@ msgstr "Klasik"
 
 #: libkwave/GenreType.cpp:131
 msgid "Instrumental"
-msgstr "Enstrümental"
+msgstr "Enstrümantal"
 
 #: libkwave/GenreType.cpp:132
 msgid "Acid"
@@ -2693,7 +2688,7 @@ msgstr "Uzay"
 
 #: libkwave/GenreType.cpp:143
 msgid "Meditative"
-msgstr "Meditative"
+msgstr "Meditatif"
 
 #: libkwave/GenreType.cpp:144
 msgid "Instrumental Pop"
@@ -2765,11 +2760,11 @@ msgstr "Pop/Funk"
 
 #: libkwave/GenreType.cpp:161
 msgid "Jungle"
-msgstr "Cıngıl"
+msgstr "Jungle"
 
 #: libkwave/GenreType.cpp:162
 msgid "Native American"
-msgstr "Doğal Amerikan"
+msgstr "Yerli Amerikan"
 
 #: libkwave/GenreType.cpp:163
 msgid "Cabaret"
@@ -2801,7 +2796,7 @@ msgstr "Lo-Fi"
 
 #: libkwave/GenreType.cpp:170
 msgid "Tribal"
-msgstr "Tribal"
+msgstr "Kabilesel"
 
 #: libkwave/GenreType.cpp:171
 msgid "Acid Punk"
@@ -2817,7 +2812,7 @@ msgstr "Polka"
 
 #: libkwave/GenreType.cpp:174
 msgid "Retro"
-msgstr "Eski Moda"
+msgstr "Retro"
 
 #: libkwave/GenreType.cpp:175
 msgid "Musical"
@@ -2861,7 +2856,7 @@ msgstr "Latin"
 
 #: libkwave/GenreType.cpp:187
 msgid "Revival"
-msgstr "Dinsel"
+msgstr "Uyanış"
 
 #: libkwave/GenreType.cpp:188
 msgid "Celtic"
@@ -2889,7 +2884,7 @@ msgstr "Psychedelic Rock"
 
 #: libkwave/GenreType.cpp:194
 msgid "Symphonic Rock"
-msgstr "Symphonik Rock"
+msgstr "Senfonik Rock"
 
 #: libkwave/GenreType.cpp:195
 msgid "Slow Rock"
@@ -2961,7 +2956,7 @@ msgstr "Slow Jam"
 
 #: libkwave/GenreType.cpp:212
 msgid "Club"
-msgstr "Klüp"
+msgstr "Kulüp"
 
 #: libkwave/GenreType.cpp:213
 msgid "Tango"
@@ -2977,11 +2972,11 @@ msgstr "Folklör"
 
 #: libkwave/GenreType.cpp:216
 msgid "Ballad"
-msgstr "Balat"
+msgstr "Balad"
 
 #: libkwave/GenreType.cpp:217
 msgid "Power Ballad"
-msgstr "Güçlü Balat"
+msgstr "Güçlü Balad"
 
 #: libkwave/GenreType.cpp:218
 msgid "Rhythmic Soul"
@@ -3249,7 +3244,7 @@ msgstr "Sesli Kitap"
 
 #: libkwave/GenreType.cpp:288
 msgid "Audio Theatre"
-msgstr "Sesli tiyatro"
+msgstr "Sesli Tiyatro"
 
 #: libkwave/GenreType.cpp:289
 msgid "Neue Deutsche Welle"
@@ -3289,11 +3284,11 @@ msgstr "Doğrusal"
 
 #: libkwave/Interpolation.cpp:35
 msgid "Spline"
-msgstr "Eğri"
+msgstr "Spline"
 
 #: libkwave/Interpolation.cpp:36
 msgid "Polynom, nth Degree"
-msgstr "polinom, n. dereceden"
+msgstr "Polinom, n. dereceden"
 
 #: libkwave/Interpolation.cpp:37
 msgid "Polynom, 3rd Degree"
@@ -3309,12 +3304,12 @@ msgstr "Polinom, 7. dereceden"
 
 #: libkwave/Interpolation.cpp:40
 msgid "Sample and Hold"
-msgstr "Örnekle ve Dur"
+msgstr "Örnekle ve Tut"
 
 #: libkwave/Logger.cpp:75
 #, kde-format
 msgid "Failed opening the log file '%1' for writing"
-msgstr "“%1” sistem günlüğünü yazmak için açılamadı"
+msgstr "“%1” günlük dosyası, yazmak için açılamadı"
 
 #: libkwave/PlaybackController.cpp:670
 #, kde-format
@@ -3323,7 +3318,7 @@ msgstr "“%1” açılamadı"
 
 #: libkwave/PlayBackTypesMap.cpp:34 plugins/record/RecordTypesMap.cpp:47
 msgid "ALSA (Advanced Linux Sound Architecture)"
-msgstr "ALSA (Gelişmiş Linux Ses Mimârisi)"
+msgstr "ALSA (Gelişmiş Linux Ses Mimarisi)"
 
 #: libkwave/PlayBackTypesMap.cpp:39 plugins/record/RecordTypesMap.cpp:53
 msgid "OSS (Open Sound System)"
@@ -3409,12 +3404,12 @@ msgstr "Bu dosya kesildi ve bozulmuş olabilir."
 #: libkwave/SignalManager.cpp:505
 #, kde-format
 msgid "Sorry, the file type is not supported."
-msgstr "Üzgünüm, bu dosya türü desteklenmiyor."
+msgstr "Bu dosya türü desteklenmiyor."
 
 #: libkwave/SignalManager.cpp:689
 #, kde-format
 msgid "Insert Clipboard at position"
-msgstr "Pozisyona panoyu ekle"
+msgstr "Panoyu konuma ekle"
 
 #: libkwave/SignalManager.cpp:701
 #, kde-format
@@ -3454,37 +3449,37 @@ msgstr "Tüm parçaların seçimini kaldır"
 #: libkwave/SignalManager.cpp:914
 #, kde-format
 msgid "Invert Track Selection"
-msgstr "Kayıt Seçimini Tersine Çevir"
+msgstr "Parça Seçimini Tersine Çevir"
 
 #: libkwave/SignalManager.cpp:922
 #, kde-format
 msgid "Select Track"
-msgstr "Kayıt Seç"
+msgstr "Parça Seç"
 
 #: libkwave/SignalManager.cpp:929
 #, kde-format
 msgid "Deselect Track"
-msgstr "Seçimi Kaldır"
+msgstr "Parça Seçimini Kaldır"
 
 #: libkwave/SignalManager.cpp:936
 #, kde-format
 msgid "Toggle Track Selection"
-msgstr "Seçili parçayı seçer, seçiliyse iptal eder"
+msgstr "Parça Seçimini Aç/Kapat"
 
 #: libkwave/SignalManager.cpp:983
 #, kde-format
 msgid "Append Track"
-msgstr "Kayıt Ekle"
+msgstr "Parçayı Sona Ekle"
 
 #: libkwave/SignalManager.cpp:990 libkwave/undo/UndoInsertTrack.cpp:39
 #, kde-format
 msgid "Insert Track"
-msgstr "Kayıt Ekle"
+msgstr "Parça Ekle"
 
 #: libkwave/SignalManager.cpp:1013 libkwave/undo/UndoDeleteTrack.cpp:40
 #, kde-format
 msgid "Delete Track"
-msgstr "Kayıdı Sil"
+msgstr "Parçayı Sil"
 
 #: libkwave/SignalManager.cpp:1166
 #, kde-format
@@ -3507,7 +3502,7 @@ msgid ""
 "<b>Hint</b>: you can configure the amount of memory<br>available for undo "
 "under '%1'/'%2'."
 msgstr ""
-"<b>İpucu</b>: Geri almayı etkinleştirebilmek için bellek miktarınını<br> "
+"<b>İpucu</b>: Geri almayı etkinleştirebilmek için bellek miktarını<br> "
 "“%1”/“%2” altından ayarlayabilirsiniz."
 
 #: libkwave/SignalManager.cpp:1444
@@ -3543,7 +3538,7 @@ msgstr "Etiketi Sil"
 #: libkwave/SignalManager.cpp:2086
 #, kde-format
 msgid "Manual Track Selection"
-msgstr "Elle Kayıt Seçimi"
+msgstr "Elle Parça Seçimi"
 
 #: libkwave/SignalManager.cpp:2089
 #, kde-format
@@ -3568,7 +3563,7 @@ msgctxt ""
 "name of the undo action for inserting multiple meta data objects of the same "
 "type: %1=number of elements, %2=name of one element in singular"
 msgid "Insert %1 %2 objects"
-msgstr "%1 %2 nesneler ekle"
+msgstr "%1 %2 nesnesi ekle"
 
 #: libkwave/undo/UndoAddMetaDataAction.cpp:120
 #, kde-format
@@ -3587,7 +3582,7 @@ msgctxt ""
 "name of the undo action for deleting multiple meta data objects of the same "
 "type: %1=number of elements, %2=name of one element in singular"
 msgid "Delete %1 %2 objects"
-msgstr "%1 %2 nesneyi sil"
+msgstr "%1 %2 nesnesini sil"
 
 #: libkwave/undo/UndoDeleteMetaDataAction.cpp:78
 #, kde-format
@@ -3611,7 +3606,7 @@ msgctxt ""
 "name of the undo action for modifying multiple meta data objects of the same "
 "type: %1=number of elements, %2=name of one element in singular"
 msgid "Modify %1 %2 objects"
-msgstr "%1 %2 nesnelerini düzenle"
+msgstr "%1 %2 nesnesini düzenle"
 
 #: libkwave/undo/UndoModifyMetaDataAction.cpp:76
 #, kde-format
@@ -3628,19 +3623,19 @@ msgstr "%1:%2:%3.%4"
 #: libkwave/WindowFunction.cpp:32 plugins/fileinfo/FileInfoDlg.ui:987
 #, kde-format
 msgid "None"
-msgstr "Hiçbiri"
+msgstr "Yok"
 
 #: libkwave/WindowFunction.cpp:34
 msgid "Hamming"
-msgstr "hamming Düzlemesi"
+msgstr "Hamming"
 
 #: libkwave/WindowFunction.cpp:36
 msgid "Hanning"
-msgstr "Hanning Düzlemesi"
+msgstr "Hanning"
 
 #: libkwave/WindowFunction.cpp:38
 msgid "Blackman"
-msgstr "Blackman Düzlemesi"
+msgstr "Blackman"
 
 #: plugins/about/AboutDialog.cpp:129
 #, kde-format
@@ -3694,7 +3689,7 @@ msgid ""
 msgstr ""
 "<html><head/><body><p><span style=\" font-size:x-large; font-weight:600;\">K "
 "Dalga, KDE Frameworks için tasarlanmış bir ses düzenleyicisidir.</span></"
-"p><p><br/>K Dalga ile birden çok parça dosyaları da dahil olmak üzere bir "
+"p><p><br/>K Dalga ile birden çok parça dosyaları da dâhil olmak üzere bir "
 "çok çeşit ses dosyasını düzenleyebilirsiniz. Her parçanın kendisini "
 "değiştirip yeniden çalabilirsiniz.<br/>K Dalga birçok eklenti ile ses "
 "dosyasını çeşitli yollarla değiştirebilir ve grafiksel görünüm ile birlikte "
@@ -3747,7 +3742,7 @@ msgstr "%"
 #: plugins/amplifyfree/AmplifyFreePlugin.cpp:67
 #, kde-format
 msgid "Amplify Free"
-msgstr "Yükselticisiz"
+msgstr "Serbest Yükselt"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkLevelFadeIn)
 #: plugins/amplifyfree/AmplifyFreePlugin.cpp:49 plugins/record/RecordDlg.ui:530
@@ -3764,12 +3759,12 @@ msgstr "Azalarak Çık"
 #: plugins/amplifyfree/AmplifyFreePlugin.cpp:51
 #, kde-format
 msgid "Fade Intro"
-msgstr "Artarak Giriş"
+msgstr "Duraklayıp Artarak Gir"
 
 #: plugins/amplifyfree/AmplifyFreePlugin.cpp:52
 #, kde-format
 msgid "Fade Leadout"
-msgstr "Artarak Çıkış"
+msgstr "Azalarak Çıkıp Durakla"
 
 #. i18n: ectx: property (suffix), widget (QSpinBox, spinbox_2)
 #: plugins/band_pass/BandPassDialog.cpp:63 plugins/band_pass/BandPassDlg.ui:117
@@ -3794,7 +3789,7 @@ msgstr "dB"
 #: plugins/pitch_shift/PitchShiftDialog.cpp:330
 #, kde-format
 msgid "&Stop"
-msgstr "&Dur"
+msgstr "&Durdur"
 
 #. i18n: ectx: property (text), widget (QPushButton, btListen)
 #: plugins/band_pass/BandPassDialog.cpp:203
@@ -3812,7 +3807,7 @@ msgstr "&Dinle"
 #: plugins/band_pass/BandPassDlg.ui:14 plugins/band_pass/BandPassPlugin.cpp:122
 #, kde-format
 msgid "Band Pass"
-msgstr "Band Pass"
+msgstr "Bant Geçiren"
 
 #. i18n: ectx: property (suffix), widget (QSpinBox, spinbox)
 #. i18n: ectx: property (suffix), widget (QSpinBox, spinbox_2)
@@ -3861,7 +3856,7 @@ msgstr "Dosyayı kaydetmek için açılamadı."
 #: plugins/codec_audiofile/AudiofileCodecPlugin.h:57
 #, kde-format
 msgid "NeXT, Sun Audio"
-msgstr "NeXT, Sun Ses"
+msgstr "NeXT, Sun Audio"
 
 #: plugins/codec_audiofile/AudiofileCodecPlugin.h:62
 #, kde-format
@@ -3881,12 +3876,12 @@ msgstr "Ses Değişim Biçimi"
 #: plugins/codec_audiofile/AudiofileCodecPlugin.h:74
 #, kde-format
 msgid "Audio Visual Research File Format"
-msgstr "Sesli Görsel Araştırma Dosya Formatı"
+msgstr "Audio Visual Research Dosya Biçimi"
 
 #: plugins/codec_audiofile/AudiofileCodecPlugin.h:78
 #, kde-format
 msgid "Core Audio File Format"
-msgstr "Çekirdek Ses Dosya Formatı"
+msgstr "Core Audio Dosya Biçimi"
 
 #: plugins/codec_audiofile/AudiofileCodecPlugin.h:82
 #, kde-format
@@ -3896,17 +3891,17 @@ msgstr "Berkeley, IRCAM, Carl Ses Biçimi"
 #: plugins/codec_audiofile/AudiofileCodecPlugin.h:86
 #, kde-format
 msgid "NIST SPHERE Audio File Format"
-msgstr "NIST SPHERE Ses Dosya Biçimi"
+msgstr "NIST SPHERE Ses Dosyası Biçimi"
 
 #: plugins/codec_audiofile/AudiofileCodecPlugin.h:90
 #, kde-format
 msgid "Sample Vision Format"
-msgstr "Örnek Görme Biçimi"
+msgstr "Sample Vision Biçimi"
 
 #: plugins/codec_audiofile/AudiofileCodecPlugin.h:94
 #, kde-format
 msgid "Creative Voice"
-msgstr "Yaratıcı Ses"
+msgstr "Creative Voice"
 
 #: plugins/codec_audiofile/AudiofileDecoder.cpp:100
 #: plugins/codec_wav/WavDecoder.cpp:371 plugins/codec_wav/WavEncoder.cpp:537
@@ -3930,19 +3925,19 @@ msgstr "Geçersiz kodlama türü"
 #: plugins/codec_wav/WavDecoder.cpp:385 plugins/codec_wav/WavEncoder.cpp:551
 #, kde-format
 msgid "Opening the file failed"
-msgstr "Dosya açma başarısız"
+msgstr "Dosya açılamadı"
 
 #: plugins/codec_audiofile/AudiofileDecoder.cpp:115
 #: plugins/codec_wav/WavDecoder.cpp:388 plugins/codec_wav/WavEncoder.cpp:554
 #, kde-format
 msgid "Read access failed"
-msgstr "Okuma izni başarısız"
+msgstr "Okunamadı"
 
 #: plugins/codec_audiofile/AudiofileDecoder.cpp:118
 #: plugins/codec_wav/WavDecoder.cpp:391 plugins/codec_wav/WavEncoder.cpp:557
 #, kde-format
 msgid "Invalid sample format"
-msgstr "Geçersiz örnek biçimi"
+msgstr "Geçersiz örneklem biçimi"
 
 #: plugins/codec_audiofile/AudiofileDecoder.cpp:124
 #: plugins/codec_wav/WavDecoder.cpp:400 plugins/codec_wav/WavEncoder.cpp:563
@@ -3988,7 +3983,7 @@ msgstr "FLAC sesi"
 #: plugins/codec_flac/FlacDecoder.cpp:294
 #, kde-format
 msgid "Opening the FLAC bitstream failed."
-msgstr "FLAC bit akışını açılması başarısız oldu."
+msgstr "FLAC bit akışı açılamadı."
 
 #: plugins/codec_flac/FlacDecoder.cpp:304
 #, kde-format
@@ -4018,7 +4013,7 @@ msgstr "MPEG katman II sesi"
 #: plugins/codec_mp3/MP3CodecPlugin.h:85
 #, kde-format
 msgid "MPEG layer I audio"
-msgstr "MPGE katman I sesi"
+msgstr "MPEG katman I sesi"
 
 #: plugins/codec_mp3/MP3Decoder.cpp:173
 #, kde-format
@@ -4077,7 +4072,7 @@ msgstr "Sürdürmeyi hâlâ istiyor musunuz?"
 #: plugins/codec_mp3/MP3Decoder.cpp:676
 #, kde-format
 msgid "Do you want to continue and ignore all following errors?"
-msgstr "Sürdürmek ve tüm izleyin hataları yok saymak istiyor musunuz?"
+msgstr "Sürdürmek ve sonraki tüm hataları yok saymak istiyor musunuz?"
 
 #: plugins/codec_mp3/MP3Encoder.cpp:405
 #, kde-format
@@ -4125,7 +4120,7 @@ msgid ""
 "bits per sample,\n"
 "use %1 as placeholder"
 msgstr ""
-"Örnek başına bit,\n"
+"Örneklem başına bit,\n"
 "%1 yer tutucu olarak kullanılır"
 
 #: plugins/codec_mp3/MP3EncoderDialog.cpp:349
@@ -4169,7 +4164,7 @@ msgstr "Tebrikler, sınama başarı ile gerçekleşti!"
 #: plugins/codec_mp3/MP3EncoderDialogBase.ui:20
 #, kde-format
 msgid "MP3 Encoder Settings"
-msgstr "MP3 Kod Çözücüsü Ayarları"
+msgstr "MP3 Kodlayıcısı Ayarları"
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpProgram)
 #: plugins/codec_mp3/MP3EncoderDialogBase.ui:32
@@ -4196,7 +4191,7 @@ msgstr "&Seç…"
 #: plugins/codec_mp3/MP3EncoderDialogBase.ui:66
 #, kde-format
 msgid "select one of the predefined encoder setups"
-msgstr "Öntanımlı kodlayıcı kurulumlarından birini seçin"
+msgstr "önden tanımlı kodlayıcı kurulumlarından birini seçin"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, btDetect)
 #: plugins/codec_mp3/MP3EncoderDialogBase.ui:89
@@ -4262,7 +4257,7 @@ msgstr "Girdi"
 #: plugins/codec_mp3/MP3EncoderDialogBase.ui:169
 #, kde-format
 msgid "Sign:"
-msgstr "İmzala:"
+msgstr "İşaret:"
 
 #. i18n: ectx: property (toolTip), widget (QLineEdit, edByteOrder)
 #: plugins/codec_mp3/MP3EncoderDialogBase.ui:188
@@ -4294,7 +4289,7 @@ msgstr "Bayt sıralaması:"
 #: plugins/codec_mp3/MP3EncoderDialogBase.ui:259
 #, kde-format
 msgid "parameter to use signed sample format"
-msgstr "İmzalanmış örnek biçimini kullanmak için parametre"
+msgstr "işaretli örneklem biçimini kullanmak için parametre"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tabFormat)
 #. i18n: ectx: property (title), widget (QGroupBox, GroupBox1_2)
@@ -4341,7 +4336,7 @@ msgstr "tek kanallı dosyalar için parametre"
 #: plugins/codec_mp3/MP3EncoderDialogBase.ui:376
 #, kde-format
 msgid "stereo:"
-msgstr "stereo:"
+msgstr "çift kanallı:"
 
 #. i18n: ectx: property (toolTip), widget (QLineEdit, edStereo)
 #: plugins/codec_mp3/MP3EncoderDialogBase.ui:396
@@ -4485,7 +4480,7 @@ msgstr "Özgün:"
 #: plugins/codec_mp3/MP3EncoderDialogBase.ui:805
 #, kde-format
 msgid "parameter for marking the signal as original (not a copy)"
-msgstr "Sinyali orjinal gibi işaretlemek için parametre (kopya değil)"
+msgstr "Sinyali özgün gibi işaretlemek için parametre (kopya değil)"
 
 #. i18n: ectx: property (text), widget (QLabel, lblProtect)
 #: plugins/codec_mp3/MP3EncoderDialogBase.ui:821
@@ -4563,7 +4558,7 @@ msgstr "geçerli ayarlarla kısa sınama sinyalleri kodlamayı dene"
 #: plugins/codec_mp3/MP3EncoderDialogBase.ui:1050
 #, kde-format
 msgid "Test..."
-msgstr "Sına.."
+msgstr "Sına…"
 
 #: plugins/codec_ogg/OggCodecPlugin.h:60
 #, kde-format
@@ -4626,12 +4621,12 @@ msgstr "Bir veya birden çok geçersiz/erim dışında olan argümanlar."
 #: plugins/codec_ogg/OpusCommon.cpp:58
 #, kde-format
 msgid "The mode struct passed is invalid."
-msgstr "Geçirilen mod yapısı geçersizdir."
+msgstr "Geçirilen kip yapısı geçersizdir."
 
 #: plugins/codec_ogg/OpusCommon.cpp:61
 #, kde-format
 msgid "An internal error was detected."
-msgstr "Dahili hata tespit edildi."
+msgstr "Dâhilî hata tespit edildi."
 
 #: plugins/codec_ogg/OpusCommon.cpp:64
 #, kde-format
@@ -4646,7 +4641,7 @@ msgstr "Geçersiz/desteklenmeyen istek sayısı."
 #: plugins/codec_ogg/OpusCommon.cpp:70
 #, kde-format
 msgid "A decoder structure is invalid or already freed."
-msgstr "Kod çözücü yapısı geçersiz ya da hali hazırda serbest bırakılmıştır."
+msgstr "Kod çözücü yapısı geçersiz ya da hâlihazırda serbest bırakılmıştır."
 
 #: plugins/codec_ogg/OpusCommon.cpp:76
 #, kde-format
@@ -4681,8 +4676,8 @@ msgid ""
 "Sample rate %1 samples/sec is out of range,\n"
 "supported are %2 ... %3 samples/sec."
 msgstr ""
-"%1 örnek/sn örneklem hızı erimin dışındadır,\n"
-"Desteklenen aralık %2 … %3 örneklem/sn’dir."
+"%1 örneklem/sn örneklem hızı erimin dışındadır,\n"
+"Desteklenen aralık %2…%3 örneklem/sn’dir."
 
 #: plugins/codec_ogg/OpusEncoder.cpp:336 plugins/codec_ogg/OpusEncoder.cpp:355
 #, kde-format
@@ -4697,7 +4692,7 @@ msgstr "bit akışını ayarlarken opus kodlayıcısı başarısız oldu: “%1�
 #: plugins/codec_ogg/OpusEncoder.cpp:403
 #, kde-format
 msgid "Opus encoder failed configuring VBR mode: '%1'"
-msgstr "VBR modunu ayarlarken opus kodlayıcısı başarısız oldu: “%1”"
+msgstr "VBR kipini ayarlarken opus kodlayıcısı başarısız oldu: “%1”"
 
 #: plugins/codec_ogg/OpusEncoder.cpp:413
 #, kde-format
@@ -4762,12 +4757,12 @@ msgstr ""
 #: plugins/codec_wav/RIFFParser.cpp:117
 #, kde-format
 msgid "Detecting endianness (standard search)..."
-msgstr "Son hanelilik algılanıyor (standart arama)…"
+msgstr "Bayt sıralaması algılanıyor (standart arama)…"
 
 #: plugins/codec_wav/RIFFParser.cpp:146
 #, kde-format
 msgid "Detecting endianness (statistic search)..."
-msgstr "Son hanelilik algılanıyor (istatistik arama)…"
+msgstr "Bayt sıralaması algılanıyor (istatistiksel arama)…"
 
 #: plugins/codec_wav/RIFFParser.cpp:542
 #, kde-format
@@ -4839,7 +4834,7 @@ msgstr "Dosya başlığı hasarlı"
 #: plugins/codec_wav/WavDecoder.cpp:394
 #, kde-format
 msgid "internal libaudiofile error #%1: '%2'"
-msgstr "Dahili libaudiofile hatası #%1: “%2”"
+msgstr "Dâhilî libaudiofile hatası #%1: “%2”"
 
 #: plugins/codec_wav/WavEncoder.cpp:443
 #, kde-format
@@ -4847,7 +4842,7 @@ msgid ""
 "Sorry, the currently selected compression type cannot be used for saving. Do "
 "you want to use G711 ULAW compression instead?"
 msgstr ""
-"Üzgünüz, şu anda seçili sıkıştırma türü tasarruf için kullanılamaz. Bunun "
+"Üzgünüz, şu anda seçili sıkıştırma türü kaydetmek için kullanılamaz. Bunun "
 "yerine G711 ULAW sıkıştırmasını kullanmak istiyor musunuz?"
 
 #: plugins/codec_wav/WavEncoder.cpp:446
@@ -4880,19 +4875,19 @@ msgstr "%​100 DC düzeyi oluştur"
 
 #: plugins/debug/DebugPlugin.cpp:88
 msgid "MinMax Pattern"
-msgstr "En Az/Çok Deseni"
+msgstr "En Az/En Çok Deseni"
 
 #: plugins/debug/DebugPlugin.cpp:90
 msgid "Generate Sawtooth Pattern"
-msgstr "Sawtooth Deseni Oluştur"
+msgstr "Testere Dişi Deseni Oluştur"
 
 #: plugins/debug/DebugPlugin.cpp:92
 msgid "Verify Sawtooth Pattern"
-msgstr "Sawtooth Desenini Onayla"
+msgstr "Testere Dişi Desenini Doğrula"
 
 #: plugins/debug/DebugPlugin.cpp:94
 msgid "FM Sweep"
-msgstr "FM temizle"
+msgstr "FM Taraması"
 
 #: plugins/debug/DebugPlugin.cpp:104
 msgid "Labels at Stripe borders"
@@ -4900,7 +4895,7 @@ msgstr "Şerit sınırlarındaki etiketler"
 
 #: plugins/debug/DebugPlugin.cpp:108
 msgid "Dump Window Hierarchy"
-msgstr "Pencere Hiyerarşisini dök"
+msgstr "Pencere Hiyerarşisini Dök"
 
 #: plugins/debug/DebugPlugin.cpp:112
 msgid "Dump Meta Data"
@@ -4939,7 +4934,7 @@ msgstr "Sesi Dışa Aktarma Konumu Seç"
 #: plugins/export_k3b/K3BExportDialogBase.ui:35
 #, kde-format
 msgid "Input Settings"
-msgstr "Giriş Ayarları"
+msgstr "Girdi Ayarları"
 
 #. i18n: ectx: property (text), widget (QLabel, lblLabelFormat)
 #: plugins/export_k3b/K3BExportDialogBase.ui:46
@@ -4998,7 +4993,7 @@ msgstr "Yalnızca Seçimi Kullan"
 #: plugins/export_k3b/K3BExportDialogBase.ui:99
 #, kde-format
 msgid "Output Settings"
-msgstr "Çıkış Ayarları"
+msgstr "Çıktı Ayarları"
 
 #. i18n: ectx: property (text), widget (QLabel, lblOverwritePolicy)
 #: plugins/export_k3b/K3BExportDialogBase.ui:111
@@ -5069,7 +5064,7 @@ msgstr "Dışa aktarma konumu"
 #: plugins/export_k3b/K3BExportPlugin.cpp:276
 msgctxt "menu: /File/Save/Export to K3b Project..."
 msgid "Export to K3b Project..."
-msgstr "K3b Projesi olarak aktar…"
+msgstr "K3b Projesine Dışa Aktar…"
 
 #: plugins/export_k3b/K3BExportPlugin.cpp:595
 #, kde-format
@@ -5090,7 +5085,7 @@ msgid ""
 "Should I start K3b and open the audio CD project now?"
 msgstr ""
 "Bir K3b proje dosyası oluşturuldu ve ses dosyaları aktarıldı.\n"
-"K3b yi başlatmak ve ses CD projesini şimdi açmak ister misiniz?"
+"K3b’yi başlatmak ve ses CD’si projesini şimdi açmak ister misiniz?"
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, rbABR)
 #: plugins/fileinfo/CompressionWidgetBase.ui:50
@@ -5240,18 +5235,18 @@ msgid ""
 "Shows the length of the file in samples\n"
 "and if possible as time."
 msgstr ""
-"Örneklerin içindeki dosyanın boyutunu\n"
-"göster ve mümkünse zamanını."
+"Örneklemlerin içindeki dosyanın boyutunu\n"
+"ve olanaklıysa zamanını gösterin."
 
 #: plugins/fileinfo/FileInfoDialog.cpp:272
 #, kde-format
 msgid "%1 (%2 samples)"
-msgstr "%1 (%2 Örnekler)"
+msgstr "%1 (%2 örneklem)"
 
 #: plugins/fileinfo/FileInfoDialog.cpp:276 plugins/record/RecordDialog.cpp:602
 #, kde-format
 msgid "%1 samples"
-msgstr "%1 örnekler"
+msgstr "%1 örneklem"
 
 #: plugins/fileinfo/FileInfoDialog.cpp:602
 #: plugins/newsignal/NewSignalDialog.cpp:301
@@ -5263,13 +5258,13 @@ msgstr "(Tek Kanallı)"
 #: plugins/newsignal/NewSignalDialog.cpp:304
 #, kde-format
 msgid "(Stereo)"
-msgstr "(Stereo)"
+msgstr "(Çift Kanallı)"
 
 #: plugins/fileinfo/FileInfoDialog.cpp:608
 #: plugins/newsignal/NewSignalDialog.cpp:307
 #, kde-format
 msgid "(Quadro)"
-msgstr "(Dörtgen)"
+msgstr "(Dört Kanallı)"
 
 #: plugins/fileinfo/FileInfoDialog.cpp:909
 #: plugins/fileinfo/FileInfoDialog.cpp:915
@@ -5429,7 +5424,7 @@ msgstr "96000"
 #: plugins/fileinfo/FileInfoDlg.ui:388
 #, kde-format
 msgid "samples per second"
-msgstr "Saniyedeki örnekler"
+msgstr "saniyedeki örneklem"
 
 #. i18n: ectx: property (text), widget (QLabel, lblCompression_2)
 #: plugins/fileinfo/FileInfoDlg.ui:698
@@ -5508,7 +5503,7 @@ msgstr "MPEG Sürüm 2 (ISO/IEC 13818-3)"
 #: plugins/fileinfo/FileInfoDlg.ui:1016
 #, kde-format
 msgid "MPEG Version 2.5 (unofficial)"
-msgstr "MPEG Sürüm 2.5 (unofficial)"
+msgstr "MPEG Sürüm 2.5 (resmî olmayan)"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, cbMpegLayer)
 #: plugins/fileinfo/FileInfoDlg.ui:1035
@@ -5551,7 +5546,7 @@ msgstr "Takvimden bir tarih seçilmesi için bir pencere açar."
 #: plugins/fileinfo/FileInfoDlg.ui:1292 plugins/fileinfo/FileInfoDlg.ui:1295
 #, kde-format
 msgid "Set the date to today."
-msgstr "Bugünün gününü ayarlar."
+msgstr "Tarihi bugüne ayarlayın."
 
 #. i18n: ectx: property (text), widget (QPushButton, btSelectDateNow)
 #: plugins/fileinfo/FileInfoDlg.ui:1298
@@ -5635,7 +5630,7 @@ msgstr ""
 #: plugins/fileinfo/KeywordWidgetBase.ui:69
 #, kde-format
 msgid "A&uto"
-msgstr "&Otomaik"
+msgstr "&Otomatik"
 
 #. i18n: ectx: property (toolTip), widget (QListWidget, lstKeywords)
 #: plugins/fileinfo/KeywordWidgetBase.ui:82
@@ -5663,20 +5658,20 @@ msgstr "Git…"
 #: plugins/goto/InsertAtPlugin.cpp:45
 #, kde-format
 msgid "Insert At..."
-msgstr "Buraya Ekle…"
+msgstr "Şuraya Ekle…"
 
 #. i18n: ectx: property (windowTitle), widget (QDialog, LowPassDlg)
 #: plugins/lowpass/LowPassDlg.ui:14 plugins/lowpass/LowPassPlugin.cpp:106
 #, kde-format
 msgid "Low Pass"
-msgstr "Düşük Geçiş"
+msgstr "Alçak Geçiren"
 
 #. i18n: ectx: property (toolTip), widget (QSlider, slider)
 #. i18n: ectx: property (toolTip), widget (QSpinBox, spinbox)
 #: plugins/lowpass/LowPassDlg.ui:29 plugins/lowpass/LowPassDlg.ui:66
 #, kde-format
 msgid "cutoff frequency"
-msgstr "Kesilme frekansı"
+msgstr "kesim frekansı"
 
 #. i18n: ectx: property (whatsThis), widget (QSlider, slider)
 #. i18n: ectx: property (whatsThis), widget (QSpinBox, spinbox)
@@ -5687,9 +5682,9 @@ msgid ""
 "Determines the highest audible frequency, higher\n"
 "frequencies will be cut off."
 msgstr ""
-"<b>Kesilme Frekansı</b>\n"
-"En yüksek dinlenebilir frekansı bulur, daha\n"
-"yüksek frekanslar kesilir."
+"<b>Kesim Frekansı</b>\n"
+"Duyulabilir en yüksek frekansı belirler,\n"
+"daha yüksek frekanslar kesilir."
 
 #. i18n: ectx: property (windowTitle), widget (QDialog, NewSigDlg)
 #: plugins/newsignal/NewSigDlg.ui:15
@@ -5711,7 +5706,7 @@ msgstr ""
 #: plugins/newsignal/NewSigDlg.ui:168 plugins/record/RecordDlg.ui:670
 #, kde-format
 msgid "Samples per second"
-msgstr "Saniye başına örneklem"
+msgstr "Saniyedeki örneklem"
 
 #. i18n: ectx: property (text), widget (QLabel, lblBits)
 #: plugins/newsignal/NewSigDlg.ui:224
@@ -5745,7 +5740,7 @@ msgid ""
 "give the best results when processing the audio data."
 msgstr ""
 "<b>Çözünürlük</b><br>Dosyada kaydedilecek bitlerin çözünürlüğünü seçin. "
-"Bununla birlikte, K Dalga  herzaman ses dosyasını işlerken dahili çözünürlük "
+"Bununla birlikte, K Dalga her zaman ses dosyasını işlerken dâhilî çözünürlük "
 "olarak en iyi sonuçları veren 24 biti kullanır."
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, rbTime)
@@ -5764,13 +5759,13 @@ msgstr "Süre"
 #: plugins/newsignal/NewSigDlg.ui:357
 #, kde-format
 msgid "Select this to enter the number of samples directly"
-msgstr "Örneklerin sayısını direk olarak girmek için bunu seçiniz"
+msgstr "Örneklemlerin sayısını doğrudan girmek için bunu seçiniz"
 
 #. i18n: ectx: property (text), widget (QRadioButton, rbSamples)
 #: plugins/newsignal/NewSigDlg.ui:360
 #, kde-format
 msgid "Samples"
-msgstr "Örnekler"
+msgstr "Örneklem"
 
 #. i18n: ectx: property (text), widget (QLabel, lblMaximumSize_2_2)
 #: plugins/newsignal/NewSigDlg.ui:492
@@ -5947,7 +5942,7 @@ msgstr ""
 #: plugins/pitch_shift/PitchShiftPlugin.cpp:123
 #, kde-format
 msgid "Pitch Shift"
-msgstr "Atım Kaydırma"
+msgstr "Perde Kaydırma"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel1)
 #: plugins/pitch_shift/PitchShiftDlg.ui:98
@@ -6017,7 +6012,7 @@ msgstr "Yüzdeye göre"
 #: plugins/pitch_shift/PitchShiftDlg.ui:232
 #, kde-format
 msgid "change speed by a factor"
-msgstr "Etkene göre hızı değiştir"
+msgstr "hızı bir çarpanla değiştir"
 
 #. i18n: ectx: property (whatsThis), widget (QRadioButton, rbFactor)
 #: plugins/pitch_shift/PitchShiftDlg.ui:236
@@ -6033,7 +6028,7 @@ msgstr ""
 #: plugins/pitch_shift/PitchShiftDlg.ui:239
 #, kde-format
 msgid "by Factor"
-msgstr "Etkene göre"
+msgstr "Çarpana göre"
 
 #: plugins/playback/PlayBack-ALSA.cpp:54
 #, kde-format
@@ -6062,7 +6057,7 @@ msgid ""
 msgstr ""
 "Aygıt meşgûl. Başka bir uygulama aygıtı kullanıyor\n"
 "olabilir. Lütfen daha sonra yeniden deneyin.\n"
-"(İpucu: Programın adını ya da süreç numarasını\n"
+"(İpucu: Programın adını veya süreç numarasını\n"
 "bulabilirsiniz: Komut satırından\n"
 "“fuser -v %1” kullanın.)"
 
@@ -6098,12 +6093,12 @@ msgstr "Sanal / ALSA Eklentileri"
 #: plugins/playback/PlayBack-OSS.cpp:164
 #, kde-format
 msgid "The device '%1' cannot be opened in the correct mode."
-msgstr "%1 aygıtı düzgün bir modda açılamadı."
+msgstr "%1 aygıtı doğru kipte açılamadı."
 
 #: plugins/playback/PlayBack-OSS.cpp:187 plugins/playback/PlayBack-Qt.cpp:153
 #, kde-format
 msgid "%1 bits per sample are not supported"
-msgstr "Örnek başına %1 bit desteklenmiyor"
+msgstr "Örneklem başına %1 bit desteklenmiyor"
 
 #: plugins/playback/PlayBack-OSS.cpp:193
 #, kde-format
@@ -6154,7 +6149,7 @@ msgstr "%1 PulseAudio aygıtı bilinmiyor ya da artık bağlı değil"
 #: plugins/playback/PlayBack-PulseAudio.cpp:424
 #, kde-format
 msgid "playback..."
-msgstr "çal…"
+msgstr "çalma…"
 
 #: plugins/playback/PlayBack-PulseAudio.cpp:439
 #, kde-format
@@ -6210,12 +6205,12 @@ msgstr "(tek kanallı)"
 #: plugins/playback/PlayBackDialog.cpp:616 plugins/playback/PlayBackDlg.ui:350
 #, kde-format
 msgid "(stereo)"
-msgstr "(stereo)"
+msgstr "(çift kanallı)"
 
 #: plugins/playback/PlayBackDialog.cpp:617
 #, kde-format
 msgid "(quadro)"
-msgstr "(dört kanal)"
+msgstr "(dört kanallı)"
 
 #: plugins/playback/PlayBackDialog.cpp:647
 #, kde-format
@@ -6226,7 +6221,7 @@ msgstr "Çalma Aygıtını Seç"
 #: plugins/playback/PlayBackDlg.ui:20
 #, kde-format
 msgid "Playback"
-msgstr "Çal"
+msgstr "Çalma"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox2)
 #: plugins/playback/PlayBackDlg.ui:38
@@ -6238,7 +6233,7 @@ msgstr "Çalma Seçenekleri"
 #: plugins/playback/PlayBackDlg.ui:64
 #, kde-format
 msgid "Playback device"
-msgstr "Çalma Aygıtı"
+msgstr "Çalma aygıtı"
 
 #. i18n: ectx: property (whatsThis), widget (KComboBox, cbDevice)
 #: plugins/playback/PlayBackDlg.ui:67
@@ -6361,13 +6356,13 @@ msgstr "Arabellek boyutu:"
 #: plugins/playback/PlayBackDlg.ui:256
 #, kde-format
 msgid "Bits per sample:"
-msgstr "Örnek başına düşen bit sayısı:"
+msgstr "Örneklem başına bit:"
 
 #. i18n: ectx: property (toolTip), widget (KComboBox, cbBitsPerSample)
 #: plugins/playback/PlayBackDlg.ui:280
 #, kde-format
 msgid "Playback resolution in bits per sample"
-msgstr "Örnek başına bit türünden çalma çözünürlüğü"
+msgstr "Örneklem başına bit türünden çalma çözünürlüğü"
 
 #. i18n: ectx: property (whatsThis), widget (KComboBox, cbBitsPerSample)
 #: plugins/playback/PlayBackDlg.ui:283
@@ -6430,7 +6425,7 @@ msgid ""
 "p><p><i>(Sorry, not implemented yet!)</i></p>"
 msgstr ""
 "<b>Sınama</b><p>Geçerli ayarları kullanarak kısa bir ses çalmaya çalış.</"
-"p><p><i>(üzgünüz, daha gerçeklenmedi!)</i></p>"
+"p><p><i>(henüz gerçeklenmedi!)</i></p>"
 
 #. i18n: ectx: property (text), widget (QPushButton, btTest)
 #: plugins/playback/PlayBackDlg.ui:464
@@ -6449,13 +6444,13 @@ msgid "Playback Test"
 msgstr "Çalma Sınaması"
 
 #: plugins/playback/PlayBackPlugin.cpp:427
-#, kde-format
+#, fuzzy, kde-format
 msgid ""
 "You should now hear a %1 Hz test tone.<br/><br/>(If you hear clicks or "
 "dropouts, please increase<br/>the buffer size and try again)"
 msgstr ""
-"Şimdi %1 Hz sınama tonunu duymanız gerekiyor.<br/><br/>(Eğer tıklamaları ve "
-"ya bırakma seslerini<br/> duyuyorsanız lütfen arabellek boyutunu artırarak "
+"Şimdi %1 Hz sınama tonunu duymanız gerekiyor.<br/><br/>(Eğer tıklamaları "
+"veya bırakma seslerini<br/> duyuyorsanız lütfen arabellek boyutunu artırarak "
 "yeniden deneyin)"
 
 #: plugins/record/LevelMeter.cpp:280 plugins/record/LevelMeter.cpp:304
@@ -6466,7 +6461,7 @@ msgstr "%1 dB"
 #: plugins/record/Record-OSS.cpp:306
 #, kde-format
 msgid "OSS recording device (audio*)"
-msgstr "OSS kayıt aygıtı (ses*)"
+msgstr "OSS kayıt aygıtı (audio*)"
 
 #: plugins/record/Record-OSS.cpp:309
 #, kde-format
@@ -6524,7 +6519,7 @@ msgstr "Dört Kanallı"
 #: plugins/record/RecordDialog.cpp:734
 #, kde-format
 msgid "%1 tracks"
-msgstr "%1 kayıt"
+msgstr "%1 parça"
 
 #: plugins/record/RecordDialog.cpp:790
 #, kde-format
@@ -6554,7 +6549,7 @@ msgstr "Ara belleğe alınıyor…"
 #: plugins/record/RecordDialog.cpp:1036
 #, kde-format
 msgid "Prerecording..."
-msgstr "Önkayıt yapılıyor…"
+msgstr "Ön kayıt yapılıyor…"
 
 #: plugins/record/RecordDialog.cpp:1047 plugins/record/RecordDialog.cpp:1203
 #, kde-format
@@ -6564,7 +6559,7 @@ msgstr "Tetikleyici için bekleniyor…"
 #: plugins/record/RecordDialog.cpp:1058
 #, kde-format
 msgid "Recording..."
-msgstr "Kayıt ediliyor…"
+msgstr "Kaydediliyor…"
 
 #: plugins/record/RecordDialog.cpp:1076
 #, kde-format
@@ -6625,7 +6620,7 @@ msgstr "Uzunluk: %1"
 #: plugins/record/RecordDialog.cpp:1219
 #, kde-format
 msgid "(%1 samples)"
-msgstr "(%1 örnekler)"
+msgstr "(%1 örneklem)"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab_record)
 #: plugins/record/RecordDlg.ui:54
@@ -6637,13 +6632,13 @@ msgstr "Kayıt"
 #: plugins/record/RecordDlg.ui:66
 #, kde-format
 msgid "Record Control"
-msgstr "Kayıt Denetim"
+msgstr "Kayıt Denetimi"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, chkRecordPre)
 #: plugins/record/RecordDlg.ui:72
 #, kde-format
 msgid "Enable Pre-recording"
-msgstr "Önden Kaydı Etkinleştir"
+msgstr "Ön kaydı etkinleştir"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, chkRecordPre)
 #: plugins/record/RecordDlg.ui:75
@@ -6654,22 +6649,22 @@ msgid ""
 "already a few seconds before you press the record button. <i>(For example "
 "when recording from radio)</i>"
 msgstr ""
-"<b>Önden Kayıt</b> kullandığınız zaman, K Dalga dahili olarak gerçek kayıt "
-"başlamadan önce kaydetmeye başlar. Bu özellik kayıt düğmesine basmadan bir "
-"kaç saniye önce başlamasını istiyorsanız yararlıdır. <i>(örneğin radyodan "
+"<b>Önden Kayıt</b> kullandığınız zaman, K Dalga dâhilî olarak gerçek kayıt "
+"başlamadan önce kaydetmeye başlar. Bu özellik kayıt düğmesine basmadan "
+"birkaç saniye önce başlamasını istiyorsanız yararlıdır. <i>(örneğin radyodan "
 "kayıt yapıyorsanız)</i>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkRecordPre)
 #: plugins/record/RecordDlg.ui:78
 #, kde-format
 msgid "Pre-record:"
-msgstr "Önden kayıt:"
+msgstr "Ön kayıt:"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, chkRecordTime)
 #: plugins/record/RecordDlg.ui:91
 #, kde-format
 msgid "Limit the recording time"
-msgstr "Kayıt zamanı sınırı"
+msgstr "Kayıt süresini sınırla"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, chkRecordTime)
 #: plugins/record/RecordDlg.ui:94
@@ -6685,7 +6680,7 @@ msgstr ""
 #: plugins/record/RecordDlg.ui:97
 #, kde-format
 msgid "Record &time:"
-msgstr "Kayı&t zamanı:"
+msgstr "Kayı&t süresi:"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, chkRecordTrigger)
 #: plugins/record/RecordDlg.ui:110
@@ -6749,7 +6744,7 @@ msgstr ""
 #: plugins/record/RecordDlg.ui:359
 #, kde-format
 msgid "Start &at:"
-msgstr "Buradan b&aşla:"
+msgstr "Başl&ama zamanı:"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab_level)
 #. i18n: ectx: property (title), widget (QGroupBox, grpLevel)
@@ -6768,7 +6763,7 @@ msgstr "AGC:"
 #: plugins/record/RecordDlg.ui:433
 #, kde-format
 msgid "Amplify:"
-msgstr "Yükseltici:"
+msgstr "Yükselt:"
 
 #. i18n: ectx: property (suffix), widget (QSpinBox, sbLevelAmplify)
 #: plugins/record/RecordDlg.ui:452
@@ -7023,12 +7018,13 @@ msgstr "“%1” sıkıştırması başarısız oldu, “%2” kullanılıyor."
 #: plugins/record/RecordPlugin.cpp:745
 #, kde-format
 msgid "%1 bits per sample is not supported, using %2 bits per sample"
-msgstr "Örnek başına %1 bit desteklenmiyor, örnek başına %2 bit kullanılıyor"
+msgstr ""
+"Örneklem başına %1 bit desteklenmiyor, örneklem başına %2 bit kullanılıyor"
 
 #: plugins/record/RecordPlugin.cpp:758
 #, kde-format
 msgid "%1 bits per sample failed, using %2 bits per sample"
-msgstr "Örnek başına %1 bit başarısız oldu, örnek başına %2 kullanılıyor"
+msgstr "Örneklem başına %1 bit başarısız oldu, örneklem başına %2 kullanılıyor"
 
 #: plugins/record/RecordPlugin.cpp:803
 #, kde-format
@@ -7043,7 +7039,7 @@ msgstr "“%1” biçimi başarısız oldu, “%2” kullanılıyor"
 #: plugins/record/RecordPlugin.cpp:967
 #, kde-format
 msgid "The current sample format is not supported!"
-msgstr "Geçerli örnek biçimi desteklenmiyor!"
+msgstr "Geçerli örneklem biçimi desteklenmiyor!"
 
 #: plugins/record/RecordPlugin.cpp:980
 #, kde-format
@@ -7061,7 +7057,7 @@ msgstr ""
 #: plugins/record/RecordPlugin.cpp:1122
 #, kde-format
 msgid "The recording device seems to be busy."
-msgstr "Bu kayıt aygıtı meşgûl görünüyor."
+msgstr "Bu kayıt aygıtı meşgul görünüyor."
 
 #: plugins/record/RecordPlugin.cpp:1125
 #, kde-format
@@ -7143,7 +7139,7 @@ msgid ""
 "</ul>"
 msgstr ""
 "<b>Dosyaların numaralandırılmasının</b> nasıl yapılacağını belirler:<ul>\n"
-"<li>bulunan <b>en yüksek indek</b> sonrasında var olan dosyalarla "
+"<li>bulunan <b>en yüksek indeks</b> sonrasında var olan dosyalarla "
 "çakışmalardan sakınılır</li>\n"
 "<li>Numaralandırma her zaman <b>birden</b> itibaren başlar, var olan "
 "dosyalarla çakışması olasıdır</li>\n"
@@ -7153,13 +7149,13 @@ msgstr ""
 #: plugins/saveblocks/SaveBlocksDialogBase.ui:89
 #, kde-format
 msgid "Continue after highest index"
-msgstr "İçeriği vurguladıktan sonra sürdür"
+msgstr "En yüksek indeksten sonra sürdür"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, cbNumbering)
 #: plugins/saveblocks/SaveBlocksDialogBase.ui:94
 #, kde-format
 msgid "Always start with 1, overwrite if necessary"
-msgstr "Herzamana 1 ile başla, gerekliyse üstüne yaz"
+msgstr "Her zaman 1 ile başla, gerekirse üzerine yaz"
 
 #. i18n: ectx: property (text), widget (QLabel, lblExtension)
 #: plugins/saveblocks/SaveBlocksDialogBase.ui:102
@@ -7277,7 +7273,7 @@ msgstr "Sinyal verisi değiştiyse <br>sonagramı kendiliğinden güncelle"
 #: plugins/sonagram/SonagramDlg.ui:41
 #, kde-format
 msgid "On modifications"
-msgstr "Değişiklikler üstünde"
+msgstr "Değişikliklerde"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, cbFollowSelection)
 #: plugins/sonagram/SonagramDlg.ui:51
@@ -7293,7 +7289,7 @@ msgstr ""
 #: plugins/sonagram/SonagramDlg.ui:54
 #, kde-format
 msgid "Follow selection"
-msgstr "Seçimi takip et"
+msgstr "Seçimi izle"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox1)
 #: plugins/sonagram/SonagramDlg.ui:70
@@ -7409,7 +7405,7 @@ msgstr "sinyalin altında göster"
 #: plugins/sonagram/SonagramDlg.ui:308
 #, kde-format
 msgid "use grayscale"
-msgstr "gri tonlu görüntü kullan"
+msgstr "gri tonlama kullan"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cbColorMode)
 #: plugins/sonagram/SonagramDlg.ui:313
@@ -7467,7 +7463,7 @@ msgstr "Frekans: ------ Hz"
 #: plugins/sonagram/SonagramWindow.cpp:154
 #, kde-format
 msgid "Amplitude: --- %"
-msgstr "Genlik: %‒‒"
+msgstr "Genlik: %---"
 
 #: plugins/sonagram/SonagramWindow.cpp:201
 #, kde-format
@@ -7487,7 +7483,7 @@ msgstr "Genlik: %​0"
 #: plugins/sonagram/SonagramWindow.cpp:251
 #, kde-format
 msgid "Save Sonagram"
-msgstr "Sonagramı kaydet"
+msgstr "Sonagramı Kaydet"
 
 #: plugins/sonagram/SonagramWindow.cpp:272
 #, kde-format
@@ -7523,7 +7519,7 @@ msgstr "Genlik: %1 dB"
 #: plugins/stringenter/StringEnterDlg.ui:21
 #, kde-format
 msgid "Enter Command..."
-msgstr "Komut girin…"
+msgstr "Komut Gir…"
 
 #. i18n: ectx: property (text), widget (QLabel, lblCommand)
 #: plugins/stringenter/StringEnterDlg.ui:36

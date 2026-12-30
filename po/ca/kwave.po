@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: kwave\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-11 01:00+0000\n"
-"PO-Revision-Date: 2026-12-28 17:28+0100\n"
+"PO-Revision-Date: 2026-12-29 16:51+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -849,12 +849,12 @@ msgstr "Normalitza"
 #: kwave/menus.config:165
 msgctxt "menu: /Fx/Fade In"
 msgid "Fade In"
-msgstr "Apareix de forma gradual"
+msgstr "Fosa d'entrada"
 
 #: kwave/menus.config:168
 msgctxt "menu: /Fx/Fade Out"
 msgid "Fade Out"
-msgstr "Esvaeix de forma gradual"
+msgstr "Fosa de sortida"
 
 #: kwave/menus.config:171
 msgctxt "menu: /Fx/Amplify Free"
@@ -864,7 +864,7 @@ msgstr "Amplifica amb llibertat"
 #: kwave/menus.config:176
 msgctxt "menu: /Fx/Fade Intro"
 msgid "Fade Intro"
-msgstr "Esvaeix la introducció"
+msgstr "Fosa d'introducció"
 
 #: kwave/menus.config:177
 msgctxt "menu: /Fx/Fade Leadout"
@@ -3763,18 +3763,18 @@ msgstr "Amplifica amb llibertat"
 #: plugins/amplifyfree/AmplifyFreePlugin.cpp:49 plugins/record/RecordDlg.ui:530
 #, kde-format
 msgid "Fade In"
-msgstr "Apareix de forma gradual"
+msgstr "Fosa d'entrada"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkLevelFadeOut)
 #: plugins/amplifyfree/AmplifyFreePlugin.cpp:50 plugins/record/RecordDlg.ui:543
 #, kde-format
 msgid "Fade Out"
-msgstr "Esvaeix de forma gradual"
+msgstr "Fosa de sortida"
 
 #: plugins/amplifyfree/AmplifyFreePlugin.cpp:51
 #, kde-format
 msgid "Fade Intro"
-msgstr "Esvaeix la introducció"
+msgstr "Fosa d'introducció"
 
 #: plugins/amplifyfree/AmplifyFreePlugin.cpp:52
 #, kde-format
